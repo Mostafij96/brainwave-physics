@@ -152,6 +152,90 @@ const edexcelModularUnits: Unit[] = [
   },
 ];
 
+// The linear course has no units: all eight topics are examined in Papers 1P and 2P.
+const edexcelLinearUnits: Unit[] = [
+  {
+    n: 1,
+    slug: 'all-topics',
+    title: 'Topics 1–8',
+    subtitle: 'Linear course · Papers 1P and 2P (4PH1)',
+    chapters: [
+      {
+        n: 1,
+        slug: 'topic-1-forces-and-motion',
+        title: 'Forces and Motion',
+        emoji: '🚗',
+        color: 'sky',
+        spec: '1.1 – 1.33P',
+        blurb: 'Units, speed, acceleration, graphs, forces, Newton’s laws, momentum and moments.',
+      },
+      {
+        n: 2,
+        slug: 'topic-2-electricity',
+        title: 'Electricity',
+        emoji: '⚡',
+        color: 'sun',
+        spec: '2.1 – 2.28P',
+        blurb: 'Circuits, resistance, I–V graphs, sensors, power, energy, charge and static.',
+      },
+      {
+        n: 3,
+        slug: 'topic-3-waves',
+        title: 'Waves',
+        emoji: '🌊',
+        color: 'sky',
+        spec: '3.1 – 3.29P',
+        blurb: 'Wave basics, the wave equation, the EM spectrum, reflection, refraction, total internal reflection and sound.',
+      },
+      {
+        n: 4,
+        slug: 'topic-4-energy-resources-and-energy-transfer',
+        title: 'Energy Resources and Energy Transfer',
+        emoji: '🔋',
+        color: 'mint',
+        spec: '4.1 – 4.19P',
+        blurb: 'Energy stores, pathways, conservation, efficiency and energy resources.',
+      },
+      {
+        n: 5,
+        slug: 'topic-5-solids-liquids-and-gases',
+        title: 'Solids, Liquids and Gases',
+        emoji: '🧊',
+        color: 'coral',
+        spec: '5.1 – 5.22',
+        blurb: 'Density, pressure, states of matter, upthrust, heat, kinetic theory and the gas laws.',
+      },
+      {
+        n: 6,
+        slug: 'topic-6-magnetism-and-electromagnetism',
+        title: 'Magnetism and Electromagnetism',
+        emoji: '🧲',
+        color: 'grape',
+        spec: '6.1 – 6.20P',
+        blurb: 'Magnets and fields, electromagnets, the motor effect, induction, generators and transformers.',
+      },
+      {
+        n: 7,
+        slug: 'topic-7-radioactivity-and-particles',
+        title: 'Radioactivity and Particles',
+        emoji: '☢️',
+        color: 'sun',
+        spec: '7.1 – 7.26',
+        blurb: 'Atoms, isotopes, radiation, nuclear equations, half-life, fission and fusion.',
+      },
+      {
+        n: 8,
+        slug: 'topic-8-astrophysics',
+        title: 'Astrophysics',
+        emoji: '🔭',
+        color: 'sky',
+        spec: '8.1 – 8.18P',
+        blurb: 'Gravity and orbits, the life cycle of stars, the HR diagram, the Big Bang and red-shift.',
+      },
+    ],
+  },
+];
+
 export const SPECS: Spec[] = [
   // ---------- O Level ----------
   {
@@ -168,11 +252,11 @@ export const SPECS: Spec[] = [
     level: 'o-level',
     board: 'Edexcel',
     slug: 'edexcel-igcse-physics-4ph1',
-    name: 'Edexcel IGCSE Physics',
+    name: 'Edexcel IGCSE Physics (Linear)',
     code: '4PH1',
-    status: 'soon',
-    blurb: 'The linear Edexcel IGCSE Physics specification.',
-    units: [],
+    status: 'live',
+    blurb: 'Topics 1–8 in specification order, for Papers 1P and 2P.',
+    units: edexcelLinearUnits,
   },
   {
     level: 'o-level',
