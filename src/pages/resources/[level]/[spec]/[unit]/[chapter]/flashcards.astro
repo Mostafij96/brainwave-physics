@@ -66,7 +66,12 @@ const payload = JSON.stringify({
     </div>
 
     <!-- Progress -->
-    <div class="mt-5">
+    <p class="mt-5 rounded-2xl bg-white px-4 py-3 text-base text-ink">
+      <strong>How progress is counted:</strong> the bar fills only when you press <strong>✓ Know it</strong>, out of all {total}
+      cards in this chapter. <strong>✗ Review</strong> saves a card to practise again. Flipping or moving between cards does
+      not count. Your marks stay in this browser on this device.
+    </p>
+    <div class="mt-4">
       <div class="flex justify-between text-sm font-bold text-ink/60">
         <span id="fc-count">Card 1 of {total}</span>
         <span><span id="fc-know">0</span> ✓ known · <span id="fc-review">0</span> ✗ to review</span>
@@ -102,7 +107,7 @@ const payload = JSON.stringify({
       <button id="fc-good" class="btn justify-center bg-mint text-white" type="button">✓ Know it</button>
       <button id="fc-next" class="btn justify-center border-2 border-[#d6e0f5] bg-white" type="button">Next →</button>
     </div>
-    <p class="mt-4 text-center text-xs font-bold text-ink/50">
+    <p class="mt-4 text-center text-base font-extrabold text-ink">
       Keyboard: Space = flip · ← → = move · 1 = review · 2 = know it
     </p>
 
@@ -143,11 +148,12 @@ const payload = JSON.stringify({
   .fc-back { background: var(--color-mint-soft); border-color: #8fe0c1; transform: rotateY(180deg); }
   .fc-label { font-family: var(--font-display); font-size: 0.8rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #4a5a80; }
   .fc-tag { margin-left: 0.5rem; border-radius: 9999px; background: white; padding: 0.1rem 0.6rem; font-size: 0.7rem; letter-spacing: 0; text-transform: none; }
+  .fc-tag:empty { display: none; }
   .fc-body { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 0.5rem; font-size: 1.25rem; line-height: 1.5; color: var(--color-ink); }
   .fc-front .fc-body { font-size: 1.5rem; font-weight: 800; font-family: var(--font-display); }
   .fc-back .fc-body p:first-child { font-size: 1.6rem; font-weight: 800; font-family: var(--font-display); }
   .fc-back .fc-body p + p { font-size: 1.05rem; color: #3a4764; }
-  .fc-hint { font-size: 0.75rem; font-weight: 700; color: #6b7aa0; }
+  .fc-hint { font-size: 1.05rem; font-weight: 800; color: var(--color-ink); }
   #fc-review-only[aria-pressed='true'] { background: var(--color-coral-soft); border-color: #ffb3b3; }
   @media (prefers-reduced-motion: reduce) { .fc-card { transition: none; } }
 </style>
