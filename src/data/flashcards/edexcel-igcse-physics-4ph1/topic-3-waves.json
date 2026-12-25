@@ -1,558 +1,150 @@
 {
- "chapterTitle": "Waves",
+ "chapterTitle": "topic-3-waves",
  "sections": [
   {
-   "title": "Wave basics",
-   "spec": "3.1–3.4",
+   "title": "Describing waves",
+   "spec": "3.1, 3.2, 3.3, 3.4",
    "cards": [
     {
      "q": [
-      "What is a wave?"
+      "Define: energy"
      ],
      "a": [
-      "A disturbance that transfers energy and information without transferring matter"
+      "Waves transfer energy and information from one place to another without transferring matter."
      ]
     },
     {
      "q": [
-      "Transverse wave"
+      "amplitude"
      ],
      "a": [
-      "Vibrations at 90° (right angles) to the direction of energy transfer"
+      "the maximum displacement of a point from its rest (middle) position"
      ]
     },
     {
      "q": [
-      "Longitudinal wave"
+      "wavelength, <em>λ</em>"
      ],
      "a": [
-      "Vibrations parallel to the direction of energy transfer; has compressions and rarefactions"
+      "the distance between two neighbouring crests, or between any two neighbouring points at the same stage of the wave (m)"
      ]
     },
     {
      "q": [
-      "Amplitude"
+      "frequency, <em>f</em>"
      ],
      "a": [
-      "Maximum displacement from the rest position (metre)"
+      "the number of waves that pass a point each second (hertz, Hz). 1 Hz = 1 wave per second"
      ]
     },
     {
      "q": [
-      "Wavelength"
+      "period, <em>T</em>"
      ],
      "a": [
-      "Distance from a point on one wave to the same point on the next (metre)"
+      "the time for one complete wave to pass a point (s)"
      ]
     },
     {
      "q": [
-      "Frequency"
+      "wavefront"
      ],
      "a": [
-      "Number of complete waves passing a point per second (hertz)"
-     ]
-    },
-    {
-     "q": [
-      "Period"
-     ],
-     "a": [
-      "Time for one complete wave to pass a point (second)"
-     ]
-    },
-    {
-     "q": [
-      "Example of each wave type"
-     ],
-     "a": [
-      "Transverse: light, water ripples. Longitudinal: sound"
+      "a line that joins points at the same stage of the wave, such as all points on one crest"
      ]
     }
    ]
   },
   {
-   "title": "Wave equations",
-   "spec": "3.5–3.7",
+   "title": "The Doppler effect, reflection and refraction of waves",
+   "spec": "3.8, 3.9",
    "cards": [
     {
      "q": [
-      "Wave equation"
+      "Define: Doppler effect"
      ],
      "a": [
-      "v = f × λ (speed = frequency × wavelength)"
-     ]
-    },
-    {
-     "q": [
-      "Frequency and period"
-     ],
-     "a": [
-      "f = 1 ÷ T"
-     ]
-    },
-    {
-     "q": [
-      "Units of v, f, λ, T"
-     ],
-     "a": [
-      "m/s, Hz, m, s"
-     ]
-    },
-    {
-     "q": [
-      "Does frequency change the wave speed?"
-     ],
-     "a": [
-      "No — speed depends on the material; higher f means shorter λ"
-     ]
-    },
-    {
-     "q": [
-      "λ if v = 340 m/s and f = 170 Hz"
-     ],
-     "a": [
-      "λ = v ÷ f = 2.0 m"
+      "The Doppler effect is the change in the observed frequency and wavelength of a wave when its source is moving relative to the observer."
      ]
     }
    ]
   },
   {
-   "title": "Doppler, reflection, refraction",
-   "spec": "3.8–3.9",
+   "title": "Reflection and refraction of light",
+   "spec": "3.14, 3.15, 3.16",
    "cards": [
     {
      "q": [
-      "Doppler effect"
+      "Define: Law of reflection"
      ],
      "a": [
-      "Change in observed frequency/wavelength when the source moves relative to the observer"
+      "Law of reflection: the angle of incidence equals the angle of reflection."
      ]
     },
     {
      "q": [
-      "Source moving towards you"
+      "Define: Refraction"
      ],
      "a": [
-      "Shorter observed wavelength, higher observed frequency (higher pitch)"
-     ]
-    },
-    {
-     "q": [
-      "Source moving away"
-     ],
-     "a": [
-      "Longer wavelength, lower frequency (lower pitch)"
-     ]
-    },
-    {
-     "q": [
-      "Red-shift of a galaxy means"
-     ],
-     "a": [
-      "It is moving away → the Universe is expanding"
-     ]
-    },
-    {
-     "q": [
-      "Two things all waves can do"
-     ],
-     "a": [
-      "Be reflected and be refracted"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "EM spectrum",
-   "spec": "3.10–3.11",
-   "cards": [
-    {
-     "q": [
-      "The seven EM regions in order"
-     ],
-     "a": [
-      "Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma"
-     ]
-    },
-    {
-     "q": [
-      "Same for all EM waves in a vacuum"
-     ],
-     "a": [
-      "Their speed = 3.0 × 10⁸ m/s"
-     ]
-    },
-    {
-     "q": [
-      "Longest wavelength / lowest frequency"
-     ],
-     "a": [
-      "Radio waves"
-     ]
-    },
-    {
-     "q": [
-      "Shortest wavelength / highest frequency"
-     ],
-     "a": [
-      "Gamma rays"
-     ]
-    },
-    {
-     "q": [
-      "Visible colours (long → short λ)"
-     ],
-     "a": [
-      "Red, orange, yellow, green, blue, indigo, violet"
-     ]
-    },
-    {
-     "q": [
-      "Are EM waves transverse or longitudinal?"
-     ],
-     "a": [
-      "Transverse"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "EM uses",
-   "spec": "3.12",
-   "cards": [
-    {
-     "q": [
-      "Use of radio waves"
-     ],
-     "a": [
-      "Broadcasting and communications"
-     ]
-    },
-    {
-     "q": [
-      "Use of microwaves"
-     ],
-     "a": [
-      "Cooking; satellite transmissions"
-     ]
-    },
-    {
-     "q": [
-      "Use of infrared"
-     ],
-     "a": [
-      "Heaters; night-vision; remote controls"
-     ]
-    },
-    {
-     "q": [
-      "Use of ultraviolet"
-     ],
-     "a": [
-      "Fluorescent lamps; security marking"
-     ]
-    },
-    {
-     "q": [
-      "Use of X-rays"
-     ],
-     "a": [
-      "Imaging internal structures / bones"
-     ]
-    },
-    {
-     "q": [
-      "Use of gamma rays"
-     ],
-     "a": [
-      "Sterilising equipment; treating cancer"
-     ]
-    },
-    {
-     "q": [
-      "How microwaves cook food"
-     ],
-     "a": [
-      "Absorbed by water molecules → they vibrate more → temperature rises"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "EM dangers",
-   "spec": "3.13",
-   "cards": [
-    {
-     "q": [
-      "Danger of microwaves"
-     ],
-     "a": [
-      "Internal heating of body tissue"
-     ]
-    },
-    {
-     "q": [
-      "Danger of infrared"
-     ],
-     "a": [
-      "Skin burns"
-     ]
-    },
-    {
-     "q": [
-      "Danger of ultraviolet"
-     ],
-     "a": [
-      "Skin cancer; blindness"
-     ]
-    },
-    {
-     "q": [
-      "Danger of gamma rays"
-     ],
-     "a": [
-      "Cancer; cell mutation"
-     ]
-    },
-    {
-     "q": [
-      "Protection from UV"
-     ],
-     "a": [
-      "Sun-cream, sunglasses, cover the skin"
-     ]
-    },
-    {
-     "q": [
-      "Protection from gamma"
-     ],
-     "a": [
-      "Lead or concrete shielding; limit time and distance"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Reflection",
-   "spec": "3.14–3.16",
-   "cards": [
-    {
-     "q": [
-      "Law of reflection"
-     ],
-     "a": [
-      "Angle of incidence = angle of reflection (i = r)"
-     ]
-    },
-    {
-     "q": [
-      "Angles measured from…"
-     ],
-     "a": [
-      "The normal (line at 90° to the surface)"
-     ]
-    },
-    {
-     "q": [
-      "Image in a plane mirror"
-     ],
-     "a": [
-      "Same size, upright, virtual, laterally inverted, equal distance behind"
-     ]
-    },
-    {
-     "q": [
-      "Is light transverse or longitudinal?"
-     ],
-     "a": [
-      "Transverse"
-     ]
-    },
-    {
-     "q": [
-      "What is the normal?"
-     ],
-     "a": [
-      "A line drawn at 90° to the surface at the point the ray hits"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Refraction",
-   "spec": "3.17–3.19",
-   "cards": [
-    {
-     "q": [
-      "Refraction"
-     ],
-     "a": [
-      "Change of direction when a wave changes speed between media"
-     ]
-    },
-    {
-     "q": [
-      "Air → glass, which way does it bend?"
-     ],
-     "a": [
-      "Towards the normal (it slows down)"
-     ]
-    },
-    {
-     "q": [
-      "Refractive index equation"
-     ],
-     "a": [
-      "n = sin i ÷ sin r"
-     ]
-    },
-    {
-     "q": [
-      "Does n have a unit?"
-     ],
-     "a": [
-      "No"
-     ]
-    },
-    {
-     "q": [
-      "Measuring n of glass"
-     ],
-     "a": [
-      "Measure i and r for several angles; n = sin i ÷ sin r (average or graph gradient)"
-     ]
-    },
-    {
-     "q": [
-      "n if i = 40°, r = 25°"
-     ],
-     "a": [
-      "n = sin40 ÷ sin25 = 1.52"
+      "Refraction is the change in direction of a wave when it passes from one material into another, because its speed changes."
      ]
     }
    ]
   },
   {
    "title": "Total internal reflection",
-   "spec": "3.20–3.22",
+   "spec": "3.20, 3.21, 3.22",
    "cards": [
     {
      "q": [
-      "Critical angle"
+      "Define: Critical angle, c"
      ],
      "a": [
-      "The angle of incidence (in the denser medium) for which r = 90°"
+      "Critical angle, <em>c</em>: the angle of incidence (in the denser material) for which the angle of refraction is 90°."
      ]
     },
     {
      "q": [
-      "Critical-angle equation"
+      "Define: Total internal reflection (TIR)"
      ],
      "a": [
-      "sin c = 1 ÷ n"
-     ]
-    },
-    {
-     "q": [
-      "Two conditions for TIR"
-     ],
-     "a": [
-      "Dense → less dense, and i greater than the critical angle"
-     ]
-    },
-    {
-     "q": [
-      "Uses of TIR"
-     ],
-     "a": [
-      "Optical fibres (comms, endoscopes); prisms (periscopes, binoculars)"
-     ]
-    },
-    {
-     "q": [
-      "Critical angle of glass (n = 1.52)"
-     ],
-     "a": [
-      "sin c = 1 ÷ 1.52 → c = 41.1°"
+      "Total internal reflection (TIR): all the light is reflected back inside the material."
      ]
     }
    ]
   },
   {
-   "title": "Sound",
-   "spec": "3.23–3.29P",
+   "title": "Sound and the speed of sound",
+   "spec": "3.23, 3.24P, 3.25P",
    "cards": [
     {
      "q": [
-      "Is sound transverse or longitudinal?"
+      "Define: 20 Hz to 20 000 Hz"
      ],
      "a": [
-      "Longitudinal"
+      "The frequency range of human hearing is 20 Hz to 20 000 Hz (20 kHz)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sound on an oscilloscope",
+   "spec": "3.26P, 3.27P, 3.28P, 3.29P",
+   "cards": [
+    {
+     "q": [
+      "Define: Pitch"
+     ],
+     "a": [
+      "Pitch depends on the frequency of vibration of the source: higher frequency, higher pitch."
      ]
     },
     {
      "q": [
-      "Can sound travel through a vacuum?"
+      "Define: Loudness"
      ],
      "a": [
-      "No — it needs a medium"
-     ]
-    },
-    {
-     "q": [
-      "Human hearing range"
-     ],
-     "a": [
-      "20 Hz to 20 000 Hz"
-     ]
-    },
-    {
-     "q": [
-      "Speed of sound in air"
-     ],
-     "a": [
-      "About 340 m/s"
-     ]
-    },
-    {
-     "q": [
-      "Measuring the speed of sound"
-     ],
-     "a": [
-      "Two mics distance d apart + fast timer: v = d ÷ t"
-     ]
-    },
-    {
-     "q": [
-      "Apparatus to detect sound for an oscilloscope"
-     ],
-     "a": [
-      "A microphone"
-     ]
-    },
-    {
-     "q": [
-      "Time period from an oscilloscope"
-     ],
-     "a": [
-      "(squares per wave) × (time base); then f = 1 ÷ T"
-     ]
-    },
-    {
-     "q": [
-      "Pitch depends on…"
-     ],
-     "a": [
-      "Frequency (higher frequency = higher pitch)"
-     ]
-    },
-    {
-     "q": [
-      "Loudness depends on…"
-     ],
-     "a": [
-      "Amplitude (bigger amplitude = louder)"
+      "Loudness depends on the amplitude of vibration: larger amplitude, louder sound."
      ]
     }
    ]

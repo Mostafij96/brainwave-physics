@@ -8,7 +8,7 @@ export async function getStaticPaths() {
   const out = [];
   for (const { spec, unit, chapter } of allChapters()) {
     const res = await resourcesFor(spec.slug, chapter.slug);
-    if (res.deck || res.hasPractice)
+    if (res.deck || res.mcq || res.exam)
       out.push({ params: { level: spec.level, spec: spec.slug, unit: unit.slug, chapter: chapter.slug }, props: { spec, unit, chapter, res } });
   }
   return out;
@@ -22,7 +22,7 @@ const root = `resources/${spec.level}/${spec.slug}/${unit.slug}/${chapter.slug}`
 
 <Base
   title={`Topic ${chapter.n} ${chapter.title} – Free Resources`}
-  description={`Free flashcards and practice questions for ${spec.name} Topic ${chapter.n}: ${chapter.title}.`}
+  description={`Free flashcards and exam questions for ${spec.name} Topic ${chapter.n}: ${chapter.title}.`}
 >
   <div class="mx-auto max-w-3xl px-4 py-12">
     <nav class="flex flex-wrap gap-x-2 text-sm font-bold text-ink/60">
@@ -54,12 +54,22 @@ const root = `resources/${spec.level}/${spec.slug}/${unit.slug}/${chapter.slug}`
           <span class="text-2xl text-ink/30">→</span>
         </a>
       )}
-      {res.hasPractice && (
-        <a href={url(`${root}/practice/`)} class="card flex items-center gap-4 bg-mint-soft p-5">
+      {res.mcq && (
+        <a href={url(`${spec.level}/${spec.slug}/${unit.slug}/${chapter.slug}/${res.mcq}/`)} class="card flex items-center gap-4 bg-mint-soft p-5">
+          <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-white text-2xl">✅</span>
+          <span class="flex-1">
+            <span class="block text-lg font-extrabold leading-tight">Multiple-choice revision</span>
+            <span class="mt-1 block text-sm text-ink/60">Quick questions with solutions</span>
+          </span>
+          <span class="text-2xl text-ink/30">→</span>
+        </a>
+      )}
+      {res.exam && (
+        <a href={url(`${spec.level}/${spec.slug}/${unit.slug}/${chapter.slug}/${res.exam}/`)} class="card flex items-center gap-4 bg-mint-soft p-5">
           <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-white text-2xl">📝</span>
           <span class="flex-1">
-            <span class="block text-lg font-extrabold leading-tight">Practice questions</span>
-            <span class="mt-1 block text-sm text-ink/60">Exam-style questions with mark schemes</span>
+            <span class="block text-lg font-extrabold leading-tight">Exam questions</span>
+            <span class="mt-1 block text-sm text-ink/60">Past paper and exam-style questions with worked solutions</span>
           </span>
           <span class="text-2xl text-ink/30">→</span>
         </a>

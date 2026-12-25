@@ -1,5 +1,5 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { getCollection } from 'astro:content';
 import Base from '../../../../../layouts/Base.astro';
 import { COLORS, LEVELS, findChapter, findSpec } from '../../../../../data/curriculum';
 import { resourcesFor } from '../../../../../lib/resources';
@@ -26,14 +26,14 @@ const { entry, siblings, prev, next } = Astro.props;
 const { spec, unit, chapter } = findChapter(specSlug!, unitSlug!, chapterSlug!)!;
 const col = COLORS[chapter.color];
 const info = LEVELS[spec.level];
-const { Content } = await render(entry);
 const d = entry.data;
 
 const base = `${spec.level}/${spec.slug}/${unit.slug}/${chapter.slug}`;
 const href = (id: string) => url(`${base}/${id.split('/')[3]}/`);
 const res = await resourcesFor(spec.slug, chapter.slug);
 const resHref = url(`resources/${spec.level}/${spec.slug}/${unit.slug}/${chapter.slug}/`);
-const specPoints = d.spec ? d.spec.split('|').map((s) => s.trim()).filter(Boolean) : [];
+// lesson bodies are ready-made HTML; @@/ marks links to files in public/
+const body = (entry.body ?? '').replaceAll('@@/', url(''));
 ---
 
 <Base title={`${d.title} – Topic ${chapter.n} ${chapter.title}`} description={d.description} type="article">
@@ -69,7 +69,7 @@ const specPoints = d.spec ? d.spec.split('|').map((s) => s.trim()).filter(Boolea
               </li>
             ))}
           </ol>
-          {(res.deck || res.hasPractice) && (
+          {res.deck && (
             <a href={resHref} class="mt-3 flex gap-2 rounded-xl bg-sun-soft px-3 py-2 text-sm font-extrabold hover:brightness-95">
               <span>🎁</span><span>Free resources</span>
             </a>
@@ -82,21 +82,14 @@ const specPoints = d.spec ? d.spec.split('|').map((s) => s.trim()).filter(Boolea
         <div class="flex flex-wrap items-center gap-2">
           <span class={`rounded-full px-3 py-1 text-xs font-extrabold ${col.badge}`}>Topic {chapter.n}</span>
           <span class="rounded-full bg-white px-3 py-1 text-xs font-extrabold text-ink/60 border-2 border-[#d6e0f5]">
-            Section {d.order} of {siblings.length}
+            Lesson {d.order} of {siblings.length}
           </span>
           <span class="text-sm font-bold text-ink/50">⏱ {d.minutes} min read</span>
         </div>
 
         <h1 class="mt-3 text-3xl font-extrabold leading-tight md:text-4xl">{d.title}</h1>
+        {d.specRange && <p class="mt-2 text-sm font-bold text-ink/60">📌 {spec.board} specification {d.specRange}</p>}
 
-        {specPoints.length > 0 && (
-          <div class="mt-4 rounded-2xl border-2 border-dashed border-[#c5d3f0] bg-white/70 p-4">
-            <p class="text-xs font-extrabold uppercase tracking-wide text-ink/50">📌 {spec.board} specification points</p>
-            <ul class="mt-2 space-y-1 text-sm font-bold">
-              {specPoints.map((p) => <li>{p}</li>)}
-            </ul>
-          </div>
-        )}
 
         {d.youtube && (
           <div class="mt-8 aspect-video overflow-hidden rounded-3xl border-2 border-[#d6e0f5] bg-black">
@@ -111,7 +104,7 @@ const specPoints = d.spec ? d.spec.split('|').map((s) => s.trim()).filter(Boolea
         )}
 
         <div class="lesson-prose prose prose-lg mt-8 max-w-none">
-          <Content />
+          <Fragment set:html={body} />
         </div>
 
         <div class="mt-12 grid gap-4 sm:grid-cols-2">

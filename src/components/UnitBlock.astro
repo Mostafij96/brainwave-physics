@@ -26,7 +26,7 @@ const rows = await Promise.all(
 
 const learnRoot = `${spec.level}/${spec.slug}/${unit.slug}`;
 const resRoot = `resources/${spec.level}/${spec.slug}/${unit.slug}`;
-const hasAnyResource = rows.some((r) => r.res.cards || r.res.hasPractice);
+const hasAnyResource = rows.some((r) => r.res.cards || r.res.mcq || r.res.exam);
 const mini =
   'shrink-0 rounded-full bg-sun-soft px-3 py-1 text-xs font-extrabold text-ink/80 hover:bg-sun hover:text-ink';
 ---
@@ -61,7 +61,7 @@ const mini =
               <a href={url(`${learnRoot}/${c.slug}/`)} class="min-w-0 flex-1 hover:text-sky">
                 <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · Spec {c.spec}</span>
                 <span class="block font-display text-lg font-extrabold leading-tight">{c.title}</span>
-                <span class="block text-sm text-ink/60">{topics} topics</span>
+                <span class="block text-sm text-ink/60">{topics} lessons</span>
               </a>
             ) : (
               <div class="min-w-0 flex-1 opacity-60">
@@ -77,7 +77,7 @@ const mini =
             </a>
           )}
 
-          {mode === 'learn' && (res.cards > 0 || res.hasPractice) && (
+          {mode === 'learn' && (res.cards > 0 || res.mcq || res.exam) && (
             <a href={chapterRes} class={mini}>Free resources</a>
           )}
           {mode === 'resources' && (
@@ -85,9 +85,8 @@ const mini =
               {res.deck && (
                 <a href={url(`${resRoot}/${c.slug}/flashcards/`)} class={mini}>🃏 Flashcards ({res.cards})</a>
               )}
-              {res.hasPractice && (
-                <a href={url(`${resRoot}/${c.slug}/practice/`)} class={mini}>📝 Practice questions</a>
-              )}
+              {res.mcq && <a href={url(`${learnRoot}/${c.slug}/${res.mcq}/`)} class={mini}>✅ Multiple choice</a>}
+              {res.exam && <a href={url(`${learnRoot}/${c.slug}/${res.exam}/`)} class={mini}>📝 Exam questions</a>}
             </span>
           )}
         </li>

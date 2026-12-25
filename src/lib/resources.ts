@@ -20,18 +20,18 @@ export const getDeck = (specSlug: string, chapterSlug: string): Deck | undefined
 };
 export const cardCount = (deck?: Deck) => (deck ? deck.sections.reduce((n, s) => n + s.cards.length, 0) : 0);
 
-// Practice questions: src/content/practice/<spec>/<chapter>.md  (entry id = "<spec>/<chapter>")
-export const getPractice = async (specSlug: string, chapterSlug: string) => {
-  const all = await getCollection('practice');
-  return all.find((e) => e.id === `${specSlug}/${chapterSlug}`);
-};
-
 export interface ChapterResources {
   deck?: Deck;
   cards: number;
-  hasPractice: boolean;
+  mcq?: string; // lesson slug of the multiple-choice revision
+  exam?: string; // lesson slug of the exam questions
 }
 export const resourcesFor = async (specSlug: string, chapterSlug: string): Promise<ChapterResources> => {
   const deck = getDeck(specSlug, chapterSlug);
-  return { deck, cards: cardCount(deck), hasPractice: !!(await getPractice(specSlug, chapterSlug)) };
+  const lessons = (await getCollection('lessons')).filter((l) => {
+    const [spec, , chapter] = l.id.split('/');
+    return spec === specSlug && chapter === chapterSlug;
+  });
+  const slugOf = (kind: string) => lessons.find((l) => l.data.kind === kind)?.id.split('/')[3];
+  return { deck, cards: cardCount(deck), mcq: slugOf('mcq'), exam: slugOf('exam') };
 };

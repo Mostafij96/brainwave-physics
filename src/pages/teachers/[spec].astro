@@ -1,0 +1,81 @@
+---
+// Free files live in public/teachers/<spec>/.
+// Paid files are deliberately NOT in this project: the GitHub repository is public.
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../config';
+import { liveSpecs, findSpec } from '../../data/curriculum';
+import { url } from '../../lib/url';
+
+export function getStaticPaths() {
+  return liveSpecs().map((s) => ({ params: { spec: s.slug } }));
+}
+
+const spec = findSpec(Astro.params.spec!)!;
+const lectures = (await getCollection('lessons')).filter((l) => l.id.startsWith(`${spec.slug}/`));
+const files = url(`teachers/${spec.slug}/`);
+
+const free = [
+  { icon: '🗓️', title: 'Full-syllabus lesson plan', type: 'Word, editable', file: 'lesson-plan.docx' },
+  { icon: '📘', title: 'Sample lecture notes (Topic 1, Lesson 1)', type: 'Word, editable', file: 'sample-lecture-notes.docx' },
+  { icon: '🖥️', title: 'Sample slides (Topic 1)', type: 'PowerPoint, editable', file: 'sample-slides.pptx' },
+];
+const paid = [
+  { icon: '📚', title: `Editable lecture notes: all ${lectures.length} lessons`, text: 'Word files you can adapt, with worked examples, practice and solutions.' },
+  { icon: '🖥️', title: 'Slides for every topic', text: 'Editable PowerPoint files for classroom teaching.' },
+  { icon: '❓', title: 'Topic-wise question bank', text: 'Chapter-by-chapter questions for homework and class tests.' },
+  { icon: '🧪', title: 'Mock tests', text: 'Full mock papers with answer sheets.' },
+];
+---
+
+<Base
+  title={`Teacher resources – ${spec.name}`}
+  description={`Free lesson plan and samples for ${spec.name}, plus editable lectures, question banks and mock tests.`}
+>
+  <div class="mx-auto max-w-4xl px-4 py-12">
+    <nav class="flex flex-wrap gap-x-2 text-sm font-bold text-ink/60">
+      <a href={url('teachers/')} class="hover:text-sky">For Teachers</a> <span>›</span>
+      <span>{spec.name}</span>
+    </nav>
+    <h1 class="mt-3 text-3xl font-extrabold md:text-4xl">{spec.name}</h1>
+    <p class="mt-1 font-bold text-ink/60">Teacher resources · Specification {spec.code}</p>
+
+    <h2 class="mt-10 text-2xl font-extrabold">Free downloads</h2>
+    <ul class="card mt-4 divide-y-2 divide-[#e6edf9] overflow-hidden">
+      {free.map((f) => (
+        <li class="flex flex-wrap items-center gap-4 px-5 py-4 sm:flex-nowrap">
+          <span class="text-3xl">{f.icon}</span>
+          <span class="min-w-0 flex-1">
+            <span class="block font-extrabold leading-tight">{f.title}</span>
+            <span class="block text-sm text-ink/60">{f.type}</span>
+          </span>
+          <a href={files + f.file} download class="shrink-0 rounded-full bg-mint px-4 py-2 text-sm font-extrabold text-white">
+            Download
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <h2 class="mt-12 text-2xl font-extrabold">Full teacher pack (paid)</h2>
+    <ul class="card mt-4 divide-y-2 divide-[#e6edf9] overflow-hidden">
+      {paid.map((p) => (
+        <li class="flex items-center gap-4 px-5 py-4">
+          <span class="text-3xl">{p.icon}</span>
+          <span class="min-w-0 flex-1">
+            <span class="block font-extrabold leading-tight">{p.title}</span>
+            <span class="block text-sm text-ink/60">{p.text}</span>
+          </span>
+          <span class="shrink-0 text-xl" title="Paid">🔒</span>
+        </li>
+      ))}
+    </ul>
+
+    <div class="mt-6 rounded-[2rem] bg-sun-soft p-6 text-center">
+      {SITE.teacherContact ? (
+        <a href={SITE.teacherContact} class="btn bg-sky text-white" target="_blank" rel="noopener">Request the full pack →</a>
+      ) : (
+        <p class="font-extrabold">Ordering details are coming soon.</p>
+      )}
+    </div>
+  </div>
+</Base>

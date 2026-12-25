@@ -353,3 +353,38 @@ a.nav-spec:hover {
 .m-link:hover {
   background: var(--color-sun-soft);
 }
+
+/* ---------- Lecture-note elements ---------- */
+.lesson-prose .table-wrap { overflow-x: auto; margin: 1.25rem 0; }
+.lesson-prose .table-wrap table { display: table; width: 100%; margin: 0; background: white; }
+.lesson-prose th, .lesson-prose td { padding: 0.5rem 0.75rem !important; vertical-align: top; }
+.lesson-prose .working {
+  display: grid; gap: 0.75rem 1.5rem; margin: 1rem 0; padding: 1rem 1.25rem;
+  border-radius: 1.25rem; border: 2px solid #d6e0f5; background: white;
+}
+@media (min-width: 640px) { .lesson-prose .working { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
+.lesson-prose .working .given { border-bottom: 2px dashed #d6e0f5; }
+@media (min-width: 640px) { .lesson-prose .working .given { border-bottom: 0; border-right: 2px dashed #d6e0f5; padding-right: 1rem; } }
+.lesson-prose .working p { margin: 0.35rem 0; }
+.lesson-prose .answer {
+  margin: 0.75rem 0 1.25rem; padding: 0.5rem 1.25rem; border-radius: 1rem;
+  background: var(--color-mint-soft); border: 2px solid #a9ead2; font-weight: 800;
+}
+.lesson-prose .answer p { margin: 0.25rem 0; }
+.lesson-prose ul.options {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 0.5rem; padding: 0; list-style: none;
+}
+.lesson-prose ul.options li { margin: 0; padding: 0.5rem 0.9rem; border-radius: 0.85rem; border: 2px solid #d6e0f5; background: white; }
+.lesson-prose math { font-size: 1.1em; }
+.lesson-prose .callout-formula math { font-size: 1.35em; }
+.lesson-prose math .boxed { border: 2px solid var(--color-grape); padding: 0.2em 0.4em; }
+.callout-think { background: #fff0dc; border-color: #ffd29a; }
+.callout-think .callout-title { color: #b8610a; }
+.lesson-prose details.markscheme {
+  margin: 1rem 0; padding: 0.25rem 1rem; border-radius: 1.25rem;
+  border: 2px solid #a9ead2; background: var(--color-mint-soft);
+}
+.lesson-prose details.markscheme summary { cursor: pointer; padding: 0.5rem 0; font-weight: 800; color: #0f8a64; }
+
+.lesson-prose math { math-style: normal; }

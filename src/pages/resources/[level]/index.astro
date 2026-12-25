@@ -16,7 +16,7 @@ const groups = BOARDS.map((board) => ({ board, specs: specsFor(level).filter((s)
 
 <Base
   title={`${info.title} Physics Resources – All Specifications`}
-  description={`Free ${info.title} Physics flashcards and practice questions. Choose your specification.`}
+  description={`Free ${info.title} Physics flashcards and exam questions. Choose your specification.`}
 >
   <div class="mx-auto max-w-4xl px-4 py-12">
     <nav class="flex flex-wrap gap-x-2 text-sm font-bold text-ink/60">
@@ -36,7 +36,7 @@ const groups = BOARDS.map((board) => ({ board, specs: specsFor(level).filter((s)
                 <a href={url(`resources/${s.level}/${s.slug}/`)} class="flex items-center gap-4 px-4 py-4 hover:bg-sun-soft">
                   <span class="min-w-0 flex-1">
                     <span class="block font-display text-lg font-extrabold leading-tight">{s.name}</span>
-                    <span class="block text-sm text-ink/60">{s.code && <>Code {s.code} · </>}Flashcards and practice questions</span>
+                    <span class="block text-sm text-ink/60">{s.code && <>Code {s.code} · </>}Flashcards and exam questions</span>
                   </span>
                   <span class="text-2xl text-ink/30">→</span>
                 </a>

@@ -243,7 +243,7 @@ export const SPECS: Spec[] = [
     board: 'Edexcel',
     slug: 'edexcel-igcse-modular',
     name: 'Edexcel IGCSE Physics (Modular)',
-    code: '4WPH1 & 4WPH2',
+    code: '4XPH1',
     status: 'live',
     blurb: 'Unit 1 (Topics 1–4) and Unit 2 (Topics 5–9) in specification order.',
     units: edexcelModularUnits,
