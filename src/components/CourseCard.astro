@@ -1,0 +1,37 @@
+---
+// One card per specification, identical everywhere: board, qualification, code, status and contents.
+import { getCollection } from 'astro:content';
+import { LEVELS, type Spec } from '../data/curriculum';
+import { url } from '../lib/url';
+
+interface Props {
+  spec: Spec;
+}
+const { spec } = Astro.props;
+const lessons = (await getCollection('lessons')).filter((l) => l.id.startsWith(`${spec.slug}/`));
+const chapters = spec.units.flatMap((u) => u.chapters);
+const ready = new Set(lessons.map((l) => l.id.split('/')[2])).size;
+const live = spec.status === 'live';
+const status = !live ? 'Coming soon' : ready === chapters.length ? 'Available' : `${ready} of ${chapters.length} topics ready`;
+const badge = !live ? 'bg-[#eef2fb] text-ink/60' : ready === chapters.length ? 'bg-mint-soft text-mint' : 'bg-sun-soft text-sky';
+const name = spec.name.replace(`${spec.board} `, '');
+---
+
+<div class:list={['card flex flex-col p-6', !live && 'opacity-75']}>
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <span class="text-xs font-extrabold uppercase tracking-wide text-sky">{spec.board} · {LEVELS[spec.level].title}</span>
+    <span class={`rounded-full px-3 py-1 text-xs font-extrabold ${badge}`}>{status}</span>
+  </div>
+  <h3 class="mt-3 text-xl font-extrabold leading-tight">{name}</h3>
+  {spec.code && <p class="mt-1 text-sm font-bold text-ink/60">Specification code {spec.code}</p>}
+  <p class="mt-3 flex-1 text-sm text-ink/75">{spec.blurb}</p>
+  {live && (
+    <>
+      <p class="mt-4 text-sm font-extrabold">{lessons.length} lessons · quizzes · flashcards</p>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <a href={url(`${spec.level}/${spec.slug}/`)} class="btn bg-sky px-4 py-2 text-sm text-white">Open course →</a>
+        <a href={url(`resources/${spec.level}/${spec.slug}/`)} class="btn border-2 border-[#d6e0f5] bg-white px-4 py-2 text-sm">Resources</a>
+      </div>
+    </>
+  )}
+</div>

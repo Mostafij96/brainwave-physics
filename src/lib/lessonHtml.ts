@@ -25,11 +25,12 @@ function describeImages(html: string, title: string) {
 
 export function lessonHtml(raw: string, base: string, title: string) {
   const toc: TocItem[] = [];
+  let count = 0; // every heading gets its own id, listed or not
   let html = raw.replaceAll('@@/', base);
   // "On this page": give each heading an id while collecting them
   html = html.replace(/<h([23])>([\s\S]*?)<\/h\1>/g, (_, level, inner) => {
     const text = strip(inner);
-    const id = `s${toc.length + 1}`;
+    const id = `s${++count}`;
     if (!/^Question/i.test(text)) toc.push({ id, text, sub: level === '3' });
     return `<h${level} id="${id}">${inner}</h${level}>`;
   });

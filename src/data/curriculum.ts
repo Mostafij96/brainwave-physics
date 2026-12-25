@@ -264,7 +264,7 @@ export const SPECS: Spec[] = [
     name: 'Edexcel IGCSE Physics (Modular)',
     code: '4XPH1',
     status: 'live',
-    blurb: 'Unit 1 (Topics 1–4) and Unit 2 (Topics 5–9) in specification order.',
+    blurb: 'Two units that are examined separately: Unit 1 covers Topics 1–4 and Unit 2 covers Topics 5–9.',
     units: edexcelModularUnits,
   },
   {
@@ -274,7 +274,7 @@ export const SPECS: Spec[] = [
     name: 'Edexcel IGCSE Physics (Linear)',
     code: '4PH1',
     status: 'live',
-    blurb: 'Topics 1–8 in specification order, for Papers 1P and 2P.',
+    blurb: 'All eight topics are examined together at the end of the course, in Papers 1P and 2P.',
     units: edexcelLinearUnits,
   },
   {
@@ -294,7 +294,7 @@ export const SPECS: Spec[] = [
     name: 'Cambridge O Level Physics',
     code: '5054',
     status: 'live',
-    blurb: 'Syllabus order. Topic 1 is ready; more topics are being added.',
+    blurb: 'Six topics in syllabus order. More topics are being added.',
     units: cambridge5054Units,
   },
   // ---------- A Level ----------

@@ -7,7 +7,7 @@ chapter: 1
 chapterTitle: "motion forces and energy"
 order: 22
 specRange: "1.1–1.8"
-kind: lesson
+kind: exam
 minutes: 7
 ---
 <p><strong>Today you will learn to:</strong></p>

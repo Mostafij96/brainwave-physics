@@ -24,8 +24,9 @@ const courses = (['Cambridge', 'Edexcel'] as const).map((board) => ({
   })),
 }));
 const links = [
+  { label: 'Practice', href: url('practice/') },
   { label: 'Free Resources', href: url('resources/') },
-  { label: '🔍 Search', href: url('search/') },
+  { label: 'Search', href: url('search/') },
   { label: 'For Teachers', href: url('teachers/') },
   { label: 'About', href: url('about/') },
   ...(SITE.contact ? [{ label: 'Contact', href: url('contact/') }] : []),

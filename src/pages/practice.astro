@@ -1,0 +1,160 @@
+---
+// Every quiz, exam-question lesson and past-paper section in one place, built from the lessons themselves.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { liveSpecs } from '../data/curriculum';
+import { lessonHtml } from '../lib/lessonHtml';
+import { url } from '../lib/url';
+
+const PRACTICE = /multiple-choice|extra practice|practice questions|independent practice/i;
+const PAST = /past[- ]paper/i;
+const lessons = await getCollection('lessons');
+
+function info(body: string, title: string) {
+  const { toc } = lessonHtml(body, '', title);
+  const find = (re: RegExp, not?: RegExp) => toc.find((t) => re.test(t.text) && !/solutions/i.test(t.text) && !(not && not.test(t.text)))?.id;
+  // count the multiple-choice blocks inside the practice sections
+  let quiz = 0;
+  for (const part of body.split(/(?=<h2>)/)) {
+    const heading = part.match(/^<h2>([\s\S]*?)<\/h2>/)?.[1].replace(/<[^>]+>/g, '') ?? '';
+    if (!PRACTICE.test(heading) || PAST.test(heading) || /solutions/i.test(heading)) continue;
+    quiz += (part.match(/<ul class="options">|<table><tr><th><strong>A<\/strong>/g) ?? []).length;
+  }
+  return { quiz, practice: find(PRACTICE, PAST), past: find(PAST) };
+}
+
+const courses = liveSpecs().map((spec) => ({
+  spec,
+  chapters: spec.units
+    .flatMap((u) => u.chapters.map((c) => ({ unit: u, c })))
+    .map(({ unit, c }) => ({
+      c,
+      items: lessons
+        .filter((l) => l.id.startsWith(`${spec.slug}/${unit.slug}/${c.slug}/`))
+        .sort((a, b) => a.data.order - b.data.order)
+        .map((l) => ({
+          title: l.data.title,
+          kind: l.data.kind,
+          href: url(`${spec.level}/${l.id}/`),
+          ...info(l.body ?? '', l.data.title),
+        }))
+        .filter((i) => i.quiz || i.practice || i.past || i.kind === 'exam'),
+    }))
+    .filter((ch) => ch.items.length),
+}));
+const chip = 'rounded-full px-3 py-1 text-xs font-extrabold';
+---
+
+<Base title="Practice questions and quizzes" description="Click-to-answer quizzes, exam-style questions and past-paper questions for Cambridge and Edexcel Physics, by course and topic.">
+  <div class="mx-auto max-w-4xl px-4 py-12">
+    <h1 class="text-4xl font-extrabold">Practice</h1>
+    <p class="mt-2 max-w-2xl text-ink/70">
+      Choose your course, topic and question type. Quizzes mark your answer at once; written questions have worked
+      solutions to check against.
+    </p>
+
+    <form id="filters" class="mt-6 grid gap-3 sm:grid-cols-3">
+      <label class="text-sm font-extrabold">Course
+        <select id="f-course" class="mt-1 w-full rounded-2xl border-2 border-[#d6e0f5] bg-white px-3 py-2 font-bold">
+          {courses.map((c) => <option value={c.spec.slug}>{c.spec.name}</option>)}
+        </select>
+      </label>
+      <label class="text-sm font-extrabold">Topic
+        <select id="f-topic" class="mt-1 w-full rounded-2xl border-2 border-[#d6e0f5] bg-white px-3 py-2 font-bold">
+          <option value="">All topics</option>
+        </select>
+      </label>
+      <label class="text-sm font-extrabold">Question type
+        <select id="f-type" class="mt-1 w-full rounded-2xl border-2 border-[#d6e0f5] bg-white px-3 py-2 font-bold">
+          <option value="">All types</option>
+          <option value="quiz">Multiple-choice quiz</option>
+          <option value="practice">Exam-style practice</option>
+          <option value="past">Past-paper questions</option>
+        </select>
+      </label>
+    </form>
+
+    {courses.map((course) => (
+      <div class="mt-8" data-course={course.spec.slug}>
+        <h2 class="text-2xl font-extrabold">{course.spec.name}</h2>
+        {course.chapters.map((ch) => (
+          <details class="card mt-4 p-4" data-topic={ch.c.slug} data-label={`Topic ${ch.c.n}: ${ch.c.title}`}>
+            <summary class="cursor-pointer font-display text-lg font-extrabold">{ch.c.emoji} Topic {ch.c.n}: {ch.c.title}</summary>
+            <ul class="mt-3 divide-y-2 divide-[#e6edf9]">
+              {ch.items.map((i) => (
+                <li class="flex flex-wrap items-center gap-2 py-3" data-item>
+                  <span class="min-w-0 flex-1 basis-56 font-bold">{i.title}</span>
+                  {i.quiz > 0 && (
+                    <a class={`${chip} bg-sky text-white`} data-type="quiz" href={i.practice ? `${i.href}#${i.practice}` : i.href}>
+                      Quiz · {i.quiz}
+                    </a>
+                  )}
+                  {(i.practice || i.kind === 'exam') && (
+                    <a class={`${chip} bg-mint-soft`} data-type="practice" href={i.practice ? `${i.href}#${i.practice}` : i.href}>
+                      {i.kind === 'exam' ? 'Exam questions' : 'Exam-style practice'}
+                    </a>
+                  )}
+                  {i.past && <a class={`${chip} bg-[#fff6dc]`} data-type="past" href={`${i.href}#${i.past}`}>Past paper</a>}
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
+        <p class="mt-4 hidden font-bold" data-empty>No questions of this type here yet.</p>
+      </div>
+    ))}
+  </div>
+</Base>
+
+<script>
+  const course = document.getElementById('f-course') as HTMLSelectElement;
+  const topic = document.getElementById('f-topic') as HTMLSelectElement;
+  const type = document.getElementById('f-type') as HTMLSelectElement;
+  const blocks = Array.from(document.querySelectorAll<HTMLElement>('[data-course]'));
+
+  const save = () => {
+    try {
+      localStorage.setItem('bw-practice-course', course.value);
+    } catch {}
+  };
+
+  function topics() {
+    const current = blocks.find((b) => b.dataset.course === course.value)!;
+    const list = Array.from(current.querySelectorAll<HTMLElement>('[data-topic]'));
+    topic.replaceChildren(new Option('All topics', ''), ...list.map((d) => new Option(d.dataset.label!, d.dataset.topic!)));
+  }
+
+  function apply() {
+    for (const block of blocks) {
+      block.hidden = block.dataset.course !== course.value;
+      let shown = 0;
+      block.querySelectorAll<HTMLDetailsElement>('[data-topic]').forEach((d) => {
+        let n = 0;
+        d.querySelectorAll<HTMLElement>('[data-item]').forEach((li) => {
+          li.querySelectorAll<HTMLElement>('[data-type]').forEach((a) => (a.hidden = !!type.value && a.dataset.type !== type.value));
+          const any = !!li.querySelector('[data-type]:not([hidden])');
+          li.classList.toggle('hidden', !any);
+          if (any) n++;
+        });
+        d.hidden = (!!topic.value && d.dataset.topic !== topic.value) || !n;
+        if (topic.value) d.open = true;
+        if (!d.hidden) shown++;
+      });
+      block.querySelector<HTMLElement>('[data-empty]')!.classList.toggle('hidden', shown > 0);
+    }
+  }
+
+  try {
+    const saved = localStorage.getItem('bw-practice-course');
+    if (saved && blocks.some((b) => b.dataset.course === saved)) course.value = saved;
+  } catch {}
+  course.addEventListener('change', () => {
+    save();
+    topics();
+    apply();
+  });
+  topic.addEventListener('change', apply);
+  type.addEventListener('change', apply);
+  topics();
+  apply();
+</script>

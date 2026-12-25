@@ -6,11 +6,11 @@
   --font-display: 'Poppins', 'Nunito', ui-sans-serif, system-ui, sans-serif;
 
   --color-cream: #f7f9fc;
-  --color-ink: #0b1f44;
-  --color-sky: #0e7490;
-  --color-sky-soft: #e3f6fb;
-  --color-sun: #67e8f9;
-  --color-sun-soft: #e6fafd;
+  --color-ink: #10243a;
+  --color-sky: #0f7a8a;
+  --color-sky-soft: #e4f4f7;
+  --color-sun: #56c8e8;
+  --color-sun-soft: #e7f6fc;
   --color-coral: #c2413b;
   --color-coral-soft: #fdecea;
   --color-mint: #0f766e;
@@ -62,7 +62,7 @@ a.card:hover {
 
 /* Lesson text styling */
 .lesson-prose {
-  --tw-prose-body: #2b3752;
+  --tw-prose-body: #263445;
   --tw-prose-headings: var(--color-ink);
   --tw-prose-links: var(--color-sky);
   --tw-prose-bold: var(--color-ink);
@@ -129,7 +129,7 @@ a.card:hover {
   text-transform: uppercase;
 }
 .callout-definition { background: var(--color-sky-soft); border-color: #b9dcff; }
-.callout-definition .callout-title { color: #155e75; }
+.callout-definition .callout-title { color: #0b5f6c; }
 .callout-formula { background: var(--color-grape-soft); border-color: #cfc1ff; text-align: center; }
 .callout-formula .callout-title { color: #6b4fd8; }
 .callout-formula p:nth-of-type(2) { font-size: 1.35rem; }
@@ -390,10 +390,10 @@ a.nav-spec:hover {
 .lesson-prose math { math-style: normal; }
 
 /* ---------- Navy header ---------- */
-.site-header { background: #0b1f44; color: white; }
+.site-header { background: #10243a; color: white; }
 .site-header .nav-link:hover,
 .site-header .nav-item:hover > .nav-link,
-.site-header .nav-item:focus-within > .nav-link { background: rgba(103, 232, 249, 0.18); }
+.site-header .nav-item:focus-within > .nav-link { background: rgba(86, 200, 232, 0.2); }
 .site-header .nav-card, .site-header .m-card { color: var(--color-ink); }
 
 /* ---------- Lesson tools ---------- */
@@ -457,3 +457,11 @@ a.nav-spec:hover {
 .lesson-prose .working p.equation,
 .lesson-prose .callout p.equation { margin: 0.4rem 0; padding: 0.35rem 0.6rem; text-align: left; }
 .lesson-prose .callout-formula p.equation { text-align: center; border-left: 0; background: white; }
+
+/* body text is a little softer than headings */
+body { color: #263445; }
+h1, h2, h3, h4 { color: var(--color-ink); }
+.bg-sky h2, .bg-sky h3 { color: white; }
+
+[data-type][hidden] { display: none; }
+@media (min-width: 1024px) { .site-header .nav-link { padding-inline: 0.75rem; white-space: nowrap; } }
