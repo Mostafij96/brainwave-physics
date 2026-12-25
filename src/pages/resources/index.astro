@@ -8,12 +8,6 @@ const levels = (['o-level', 'a-level'] as const).map((slug) => {
   return { slug, ...LEVELS[slug], live: specs.filter((s) => s.status === 'live').length, total: specs.length };
 });
 
-const soon = [
-  { icon: '🧪', bg: 'bg-mint-soft', title: 'End-of-topic tests', text: 'Timed tests to check your exam readiness.' },
-  { icon: '📄', bg: 'bg-sky-soft', title: 'Formula sheets', text: 'One-page summaries of every key formula.' },
-  { icon: '🗒️', bg: 'bg-coral-soft', title: 'Revision packs', text: 'Short notes for quick last-minute revision.' },
-  { icon: '🔬', bg: 'bg-sun-soft', title: 'Required practicals', text: 'Method, results and exam questions for each practical.' },
-];
 ---
 
 <Base
@@ -40,18 +34,6 @@ const soon = [
       ))}
     </div>
 
-    <section class="mt-14">
-      <h2 class="text-2xl font-extrabold">Coming soon</h2>
-      <div class="mt-5 grid gap-5 md:grid-cols-2">
-        {soon.map((i) => (
-          <div class="card p-6">
-            <div class={`grid h-14 w-14 place-items-center rounded-2xl text-3xl ${i.bg}`}>{i.icon}</div>
-            <h3 class="mt-4 text-xl font-extrabold">{i.title}</h3>
-            <p class="mt-2 text-ink/70">{i.text}</p>
-            <span class="mt-4 inline-block rounded-full bg-cream px-3 py-1 text-xs font-extrabold text-ink/60">Coming soon</span>
-          </div>
-        ))}
-      </div>
-    </section>
+    <p class="mt-10 text-sm text-ink/60">In development: topic tests, formula sheets and revision packs.</p>
   </div>
 </Base>

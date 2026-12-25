@@ -123,7 +123,7 @@ const socials = Object.entries(SITE.social).filter(([, v]) => v);
       </div>
     </header>
 
-    <main class="flex-1">
+    <main id="top" class="flex-1">
       <slot />
     </main>
 
@@ -138,6 +138,7 @@ const socials = Object.entries(SITE.social).filter(([, v]) => v);
           <ul class="mt-2 space-y-1 text-sm">
             <li><a href={url('o-level/')} class="hover:text-sky">O Level / IGCSE</a></li>
             <li><a href={url('a-level/')} class="hover:text-sky">A Level</a></li>
+            <li><a href={url('how-to-study/')} class="hover:text-sky">How to study</a></li>
             {links.map((l) => <li><a href={l.href} class="hover:text-sky">{l.label}</a></li>)}
           </ul>
         </div>
@@ -156,5 +157,13 @@ const socials = Object.entries(SITE.social).filter(([, v]) => v);
         © {new Date().getFullYear()} {SITE.name}. All rights reserved.
       </p>
     </footer>
+    <button type="button" id="to-top" class="to-top no-print" aria-label="Back to top" hidden>↑</button>
+    <script>
+      const toTop = document.getElementById('to-top')!;
+      const show = () => (toTop.hidden = scrollY < 700);
+      addEventListener('scroll', show, { passive: true });
+      toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+      show();
+    </script>
   </body>
 </html>

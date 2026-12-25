@@ -138,7 +138,8 @@ const features = [
 
   <section class="mx-auto max-w-6xl px-4 py-6">
     <h2 class="text-3xl font-extrabold">Courses</h2>
-    <p class="mt-1 text-ink/70">Choose your exam board and specification, then pick a topic and start lesson 1.</p>
+    <p class="mt-1 text-ink/70">Choose your exam board and specification, then pick a topic and start lesson 1.
+      <a href={url('how-to-study/')} class="font-extrabold text-sky hover:underline">How to study with this site →</a></p>
     <div class="mt-5 grid gap-6 md:grid-cols-3">
       {courses.map((s) => <CourseCard spec={s} />)}
     </div>

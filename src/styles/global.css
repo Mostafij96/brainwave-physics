@@ -465,3 +465,12 @@ h1, h2, h3, h4 { color: var(--color-ink); }
 
 [data-type][hidden] { display: none; }
 @media (min-width: 1024px) { .site-header .nav-link { padding-inline: 0.75rem; white-space: nowrap; } }
+
+/* ---------- Back to top ---------- */
+.to-top {
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 30;
+  display: grid; place-items: center; width: 3rem; height: 3rem;
+  border-radius: 9999px; background: var(--color-ink); color: white;
+  font-size: 1.4rem; font-weight: 800; box-shadow: 0 6px 18px rgba(16, 36, 58, 0.3); cursor: pointer;
+}
+.to-top[hidden] { display: none; }

@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url';
+
+const steps = [
+  { title: 'Read one lesson', text: 'Start with “Today you will learn to”. Try the “Think first” question before reading on.' },
+  { title: 'Work the examples yourself', text: 'Cover the working, try each worked example on paper, then compare line by line.' },
+  { title: 'Answer the questions', text: 'Do the quiz and the written questions without looking back. Then open the solutions and mark yourself honestly.' },
+  { title: 'Fix your mistakes', text: 'Write down why each mark was lost, and reread only that part of the lesson.' },
+  { title: 'Revise with flashcards', text: 'Use the chapter flashcards a day later, then again a week later. Keep the ones marked “Review”.' },
+  { title: 'Finish the topic', text: 'Mark lessons as completed, then do the multiple-choice revision and exam questions at the end of the topic.' },
+];
+---
+
+<Base title="How to study with this site" description="A simple routine for using Brainwave Physics lessons, quizzes and flashcards to prepare for Physics exams.">
+  <div class="mx-auto max-w-3xl px-4 py-12">
+    <h1 class="text-4xl font-extrabold">How to study with this site</h1>
+    <p class="mt-2 text-ink/70">Short, regular sessions work better than one long one. Use this routine for each lesson.</p>
+    <ol class="mt-8 space-y-4">
+      {steps.map((s, i) => (
+        <li class="card flex gap-4 p-5">
+          <span class="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-sky font-display font-extrabold text-white">{i + 1}</span>
+          <span>
+            <span class="block font-display text-lg font-extrabold">{s.title}</span>
+            <span class="mt-1 block text-ink/75">{s.text}</span>
+          </span>
+        </li>
+      ))}
+    </ol>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href={url('o-level/')} class="btn bg-sky text-white">Choose your course →</a>
+      <a href={url('practice/')} class="btn border-2 border-[#d6e0f5] bg-white">Go to Practice</a>
+    </div>
+  </div>
+</Base>

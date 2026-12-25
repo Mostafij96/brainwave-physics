@@ -242,7 +242,7 @@ const cambridge5054Units: Unit[] = [
   {
     n: 1,
     slug: 'all-topics',
-    title: 'Topics 1–7',
+    title: 'Topics 1–6 and Practical Skills',
     subtitle: 'Cambridge O Level 5054 · 2026–2028 syllabus, with practical skills',
     chapters: [
       { n: 1, slug: 'topic-1-motion-forces-and-energy', title: 'Motion, Forces and Energy', emoji: '🚗', color: 'sky', spec: '1', blurb: 'Measurement, vectors, motion, forces, momentum, energy and pressure.' },
