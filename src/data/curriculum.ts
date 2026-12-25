@@ -33,6 +33,7 @@ export interface Spec {
   name: string;
   code: string;
   status: 'live' | 'soon';
+  outline?: boolean; // 'soon' specs that already have a syllabus outline page
   blurb: string;
   units: Unit[];
 }
@@ -275,6 +276,7 @@ export const SPECS: Spec[] = [
     name: 'Cambridge O Level Physics',
     code: '5054',
     status: 'soon',
+    outline: true,
     blurb: 'Cambridge O Level Physics.',
     units: [],
   },

@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { SITE } from '../config';
 import { url } from '../lib/url';
+import { SPECS } from '../data/curriculum';
 
 interface Props {
   title?: string;
@@ -12,16 +13,21 @@ const { title, description = SITE.description, type = 'website' } = Astro.props;
 const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} | ${SITE.tagline}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 
-import SpecMenu from '../components/SpecMenu.astro';
-import { LEVELS } from '../data/curriculum';
-
-const levels = (['o-level', 'a-level'] as const).map((slug) => ({ slug, title: LEVELS[slug].title }));
-const footerLinks = [
-  { label: 'O Level', href: url('o-level/') },
-  { label: 'A Level', href: url('a-level/') },
+// Every course appears once, grouped by exam board.
+const courses = (['Cambridge', 'Edexcel'] as const).map((board) => ({
+  board,
+  items: SPECS.filter((s) => s.board === board).map((s) => ({
+    name: s.name.replace(`${board} `, ''),
+    code: s.code,
+    href: s.status === 'live' || s.outline ? url(`${s.level}/${s.slug}/`) : '',
+    soon: s.status !== 'live',
+  })),
+}));
+const links = [
   { label: 'Free Resources', href: url('resources/') },
   { label: 'For Teachers', href: url('teachers/') },
   { label: 'About', href: url('about/') },
+  ...(SITE.contact ? [{ label: 'Contact', href: url('contact/') }] : []),
 ];
 const socials = Object.entries(SITE.social).filter(([, v]) => v);
 ---
@@ -49,69 +55,63 @@ const socials = Object.entries(SITE.social).filter(([, v]) => v);
     />
   </head>
   <body class="min-h-screen flex flex-col">
-    <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b-2 border-[#d6e0f5]">
+    <header class="site-header sticky top-0 z-40">
       <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
         <a href={url()} class="flex items-center gap-2 font-display text-xl font-bold">
-          <span class="grid h-10 w-10 place-items-center rounded-2xl bg-sky text-xl text-white">⚛</span>
-          <span>Brainwave <span class="text-sky">Physics</span></span>
+          <span class="grid h-10 w-10 place-items-center rounded-2xl bg-sun text-xl text-ink">⚛</span>
+          <span>Brainwave <span class="text-sun">Physics</span></span>
         </a>
 
-        <!-- Desktop menu with dropdowns -->
         <nav class="hidden items-center gap-1 lg:flex" aria-label="Main">
-          {levels.map((l) => (
-            <div class="nav-item">
-              <a href={url(`${l.slug}/`)} class="nav-link">{l.title} <span class="caret">▾</span></a>
-              <div class="nav-panel">
-                <div class="nav-card"><SpecMenu level={l.slug} kind="learn" /></div>
-              </div>
-            </div>
-          ))}
-
           <div class="nav-item">
-            <a href={url('resources/')} class="nav-link">Free Resources <span class="caret">▾</span></a>
+            <button type="button" class="nav-link">Courses <span class="caret">▾</span></button>
             <div class="nav-panel is-right">
-              <div class="nav-card nav-card-narrow">
-                {levels.map((l) => (
-                  <div class="nav-item nav-sub-item">
-                    <a href={url(`resources/${l.slug}/`)} class="nav-spec nav-sub-trigger">
-                      <span>{l.title}</span><span class="caret">◂</span>
-                    </a>
-                    <div class="nav-sub">
-                      <div class="nav-card"><SpecMenu level={l.slug} kind="resources" /></div>
-                    </div>
+              <div class="nav-card">
+                {courses.map((g) => (
+                  <div class="nav-group">
+                    <p class="nav-board">{g.board}</p>
+                    <ul>
+                      {g.items.map((c) => (
+                        <li>
+                          {c.href ? (
+                            <a href={c.href} class="nav-spec"><span>{c.name}</span>{c.soon ? <em>Soon</em> : <small>{c.code}</small>}</a>
+                          ) : (
+                            <span class="nav-spec is-soon"><span>{c.name}</span><em>Soon</em></span>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 ))}
               </div>
             </div>
           </div>
-
-          <a href={url('teachers/')} class="nav-link">For Teachers</a>
-          <a href={url('about/')} class="nav-link">About</a>
+          {links.map((l) => <a href={l.href} class="nav-link">{l.label}</a>)}
         </nav>
 
-        <!-- Mobile menu -->
         <details class="relative lg:hidden">
-          <summary class="btn cursor-pointer list-none bg-sun px-4 py-2">Menu ☰</summary>
-          <div class="card absolute right-0 mt-2 max-h-[80vh] w-72 overflow-y-auto p-2">
-            {levels.map((l) => (
-              <details class="m-group">
-                <summary>{l.title}</summary>
-                <a href={url(`${l.slug}/`)} class="nav-spec">All {l.title} specifications</a>
-                <SpecMenu level={l.slug} kind="learn" />
-              </details>
-            ))}
+          <summary class="btn cursor-pointer list-none bg-sun px-4 py-2 text-ink">Menu ☰</summary>
+          <div class="card m-card absolute right-0 mt-2 max-h-[80vh] w-72 overflow-y-auto p-2">
             <details class="m-group">
-              <summary>Free Resources</summary>
-              <a href={url('resources/')} class="nav-spec">All free resources</a>
-              {levels.map((l) => (
-                <details class="m-group m-sub">
-                  <summary>{l.title}</summary>
-                  <SpecMenu level={l.slug} kind="resources" />
-                </details>
+              <summary>Courses</summary>
+              {courses.map((g) => (
+                <div class="nav-group">
+                  <p class="nav-board">{g.board}</p>
+                  <ul>
+                    {g.items.map((c) => (
+                      <li>
+                        {c.href ? (
+                          <a href={c.href} class="nav-spec"><span>{c.name}</span>{c.soon && <em>Soon</em>}</a>
+                        ) : (
+                          <span class="nav-spec is-soon"><span>{c.name}</span><em>Soon</em></span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
             </details>
-            <a href={url('teachers/')} class="m-link">For Teachers</a>
-            <a href={url('about/')} class="m-link">About</a>
+            {links.map((l) => <a href={l.href} class="m-link">{l.label}</a>)}
           </div>
         </details>
       </div>
@@ -122,31 +122,29 @@ const socials = Object.entries(SITE.social).filter(([, v]) => v);
     </main>
 
     <footer class="mt-16 border-t-2 border-[#d6e0f5] bg-white">
-      <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3">
+      <div class="mx-auto flex max-w-6xl flex-wrap justify-between gap-8 px-4 py-10">
         <div>
           <p class="font-display text-lg font-bold">{SITE.name}</p>
-          <p class="mt-2 text-sm text-ink/70">{SITE.tagline}. Free for every student.</p>
+          <p class="mt-2 text-sm text-ink/70">{SITE.tagline}</p>
         </div>
         <div>
           <p class="font-display font-bold">Explore</p>
           <ul class="mt-2 space-y-1 text-sm">
-            {footerLinks.map((n) => (
-              <li><a href={n.href} class="hover:text-sky">{n.label}</a></li>
-            ))}
+            <li><a href={url('o-level/')} class="hover:text-sky">O Level / IGCSE</a></li>
+            <li><a href={url('a-level/')} class="hover:text-sky">A Level</a></li>
+            {links.map((l) => <li><a href={l.href} class="hover:text-sky">{l.label}</a></li>)}
           </ul>
         </div>
-        <div>
-          <p class="font-display font-bold">Follow us</p>
-          {socials.length ? (
+        {socials.length > 0 && (
+          <div>
+            <p class="font-display font-bold">Follow us</p>
             <ul class="mt-2 space-y-1 text-sm capitalize">
               {socials.map(([name, link]) => (
                 <li><a href={link} target="_blank" rel="noopener" class="hover:text-sky">{name}</a></li>
               ))}
             </ul>
-          ) : (
-            <p class="mt-2 text-sm text-ink/70">YouTube, Facebook and Instagram coming soon.</p>
-          )}
-        </div>
+          </div>
+        )}
       </div>
       <p class="border-t border-[#d6e0f5] py-4 text-center text-xs text-ink/60">
         © {new Date().getFullYear()} {SITE.name}. All rights reserved.

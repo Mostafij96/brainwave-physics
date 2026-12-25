@@ -65,6 +65,10 @@ const resHref = url(`resources/${spec.level}/${spec.slug}/${unit.slug}/${chapter
     </div>
 
     <h2 class="mt-10 text-2xl font-extrabold">Lessons in this chapter</h2>
+    <div class="mt-3">
+      <p class="text-sm font-bold text-ink/60" data-progress={lessons.map((l) => l.id).join(' ')}>0 of {lessons.length} lessons completed</p>
+      <div class="mt-1 h-2 overflow-hidden rounded-full bg-white"><div data-bar class="h-full w-0 bg-mint"></div></div>
+    </div>
     <ol class="mt-4 space-y-4">
       {lessons.map((l) => (
         <li>
@@ -78,10 +82,14 @@ const resHref = url(`resources/${spec.level}/${spec.slug}/${unit.slug}/${chapter
                 {l.data.specRange ? `Spec ${l.data.specRange}` : l.data.kind === 'mcq' ? 'Revision' : 'Practice'} · ⏱ {l.data.minutes} min
               </span>
             </span>
+            <span class="done-tick hidden" data-tick={l.id} title="Completed">✓</span>
             <span class="text-2xl text-ink/30">→</span>
           </a>
         </li>
       ))}
     </ol>
   </div>
+  <script>
+    import '../../../../../scripts/lesson';
+  </script>
 </Base>

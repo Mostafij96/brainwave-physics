@@ -2,11 +2,13 @@
 // Leave a social link as '' to hide it.
 export const SITE = {
   name: 'Brainwave Physics',
-  tagline: 'O Level & A Level Physics made simple',
+  tagline: 'Understand. Practise. Excel.',
   description:
-    'Free Edexcel IGCSE (O Level) and A Level Physics notes, worked examples, formula sheets and practice questions explained in simple English.',
+    'Free, structured Physics lessons with clear explanations, worked examples, practical guidance and exam-style questions.',
   // Where teachers ask for the paid pack, e.g. a Google Form or 'mailto:you@example.com'. '' = not set yet.
   teacherContact: '',
+  // Public contact address or form link for the Contact page. '' hides the Contact menu item.
+  contact: '',
   social: {
     youtube: '',
     facebook: '',
