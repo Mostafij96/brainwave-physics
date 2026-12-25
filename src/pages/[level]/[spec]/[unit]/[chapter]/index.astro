@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../../../../layouts/Base.astro';
-import { COLORS, LEVELS, allChapters } from '../../../../../data/curriculum';
+import { COLORS, LEVELS, allChapters, specLabel } from '../../../../../data/curriculum';
 import { resourcesFor } from '../../../../../lib/resources';
 import { url } from '../../../../../lib/url';
 
@@ -46,7 +46,7 @@ const resHref = url(`resources/${spec.level}/${spec.slug}/${unit.slug}/${chapter
       <div class="flex items-center gap-4">
         <div class="grid h-16 w-16 place-items-center rounded-2xl bg-white text-4xl">{chapter.emoji}</div>
         <div>
-          <p class="text-sm font-extrabold text-ink/60">{unit.title} · Chapter {chapter.n} · Spec {chapter.spec}</p>
+          <p class="text-sm font-extrabold text-ink/60">{unit.title} · Chapter {chapter.n} · {specLabel(chapter.spec)}</p>
           <h1 class="text-3xl font-extrabold leading-tight md:text-4xl">{chapter.title}</h1>
         </div>
       </div>

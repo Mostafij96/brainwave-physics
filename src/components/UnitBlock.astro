@@ -3,7 +3,7 @@
 //   mode="learn"      rows link to the notes; a small "Free resources" link sits at the right of each row
 //   mode="resources"  rows link to the chapter's resources; the right side shows Flashcards / Practice chips
 import { getCollection } from 'astro:content';
-import { COLORS, type Spec, type Unit } from '../data/curriculum';
+import { COLORS, type Spec, type Unit, specLabel } from '../data/curriculum';
 import { resourcesFor } from '../lib/resources';
 import { url } from '../lib/url';
 
@@ -59,25 +59,25 @@ const mini =
           {mode === 'learn' ? (
             ready ? (
               <a href={url(`${learnRoot}/${c.slug}/`)} class="min-w-0 flex-1 hover:text-sky">
-                <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · Spec {c.spec}</span>
+                <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · {specLabel(c.spec)}</span>
                 <span class="block font-display text-lg font-extrabold leading-tight">{c.title}</span>
                 <span class="block text-sm text-ink/60">{topics} lessons</span>
               </a>
             ) : (
               <div class="min-w-0 flex-1 opacity-60">
-                <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · Spec {c.spec}</span>
+                <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · {specLabel(c.spec)}</span>
                 <span class="block font-display text-lg font-extrabold leading-tight">{c.title}</span>
                 <span class="block text-sm">Coming soon</span>
               </div>
             )
           ) : res.cards > 0 || res.mcq || res.exam ? (
             <a href={chapterRes} class="min-w-0 flex-1 hover:text-sky">
-              <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · Spec {c.spec}</span>
+              <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · {specLabel(c.spec)}</span>
               <span class="block font-display text-lg font-extrabold leading-tight">{c.title}</span>
             </a>
           ) : (
             <div class="min-w-0 flex-1 opacity-60">
-              <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · Spec {c.spec}</span>
+              <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · {specLabel(c.spec)}</span>
               <span class="block font-display text-lg font-extrabold leading-tight">{c.title}</span>
               <span class="block text-sm">Coming soon</span>
             </div>

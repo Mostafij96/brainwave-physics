@@ -242,8 +242,8 @@ const cambridge5054Units: Unit[] = [
   {
     n: 1,
     slug: 'all-topics',
-    title: 'Topics 1–6',
-    subtitle: 'Cambridge O Level 5054 · 2026–2028 syllabus',
+    title: 'Topics 1–7',
+    subtitle: 'Cambridge O Level 5054 · 2026–2028 syllabus, with practical skills',
     chapters: [
       { n: 1, slug: 'topic-1-motion-forces-and-energy', title: 'Motion, Forces and Energy', emoji: '🚗', color: 'sky', spec: '1', blurb: 'Measurement, vectors, motion, forces, momentum, energy and pressure.' },
       { n: 2, slug: 'topic-2-thermal-physics', title: 'Thermal Physics', emoji: '🌡️', color: 'coral', spec: '2', blurb: 'The particle model, gas pressure, thermal properties and energy transfer.' },
@@ -251,6 +251,7 @@ const cambridge5054Units: Unit[] = [
       { n: 4, slug: 'topic-4-electricity-and-magnetism', title: 'Electricity and Magnetism', emoji: '⚡', color: 'sun', spec: '4', blurb: 'Charge, circuits, electrical safety, magnetism and electromagnetism.' },
       { n: 5, slug: 'topic-5-nuclear-physics', title: 'Nuclear Physics', emoji: '☢️', color: 'grape', spec: '5', blurb: 'The nuclear atom and radioactivity.' },
       { n: 6, slug: 'topic-6-space-physics', title: 'Space Physics', emoji: '🔭', color: 'sky', spec: '6', blurb: 'The Earth, the Solar System, stars and the Universe.' },
+      { n: 7, slug: 'topic-7-practical-skills', title: 'Practical Skills (Papers 3 and 4)', emoji: '🧪', color: 'mint', spec: 'Practical papers', blurb: 'Measurements, tables, graphs, experiments, errors, planning and practice for the Practical Test and Alternative to Practical.' },
     ],
   },
 ];
@@ -294,7 +295,7 @@ export const SPECS: Spec[] = [
     name: 'Cambridge O Level Physics',
     code: '5054',
     status: 'live',
-    blurb: 'Six topics in syllabus order, from motion and forces to space physics.',
+    blurb: 'Six theory topics plus practical skills: notes for Papers 1 to 4.',
     units: cambridge5054Units,
   },
   // ---------- A Level ----------
@@ -321,6 +322,7 @@ export const SPECS: Spec[] = [
 ];
 
 // ---------- helpers ----------
+export const specLabel = (spec: string) => (/^\d/.test(spec) ? `Spec ${spec}` : spec);
 export const BOARDS = ['Edexcel', 'Cambridge'] as const;
 export const specsFor = (level: LevelSlug) => SPECS.filter((s) => s.level === level);
 export const findSpec = (slug: string) => SPECS.find((s) => s.slug === slug);
