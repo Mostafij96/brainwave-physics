@@ -1,0 +1,47 @@
+{
+ "chapterTitle": "topic-2-thermal-physics",
+ "sections": [
+  {
+   "title": "States of matter and the particle model",
+   "spec": "2.1.1: 1, 2; 2.1.2: 1, 2",
+   "cards": [
+    {
+     "q": [
+      "Define: Absolute zero"
+     ],
+     "a": [
+      "Absolute zero, −273 °C, is the lowest possible temperature. The particles have the least kinetic energy there."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Internal energy and specific heat capacity",
+   "spec": "2.2.2: 1–4",
+   "cards": [
+    {
+     "q": [
+      "Define: Specific heat capacity"
+     ],
+     "a": [
+      "Specific heat capacity is the energy required per unit mass per unit temperature increase."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Melting, boiling, evaporation and latent heat",
+   "spec": "2.2.3: 1–7",
+   "cards": [
+    {
+     "q": [
+      "Define: Latent heat"
+     ],
+     "a": [
+      "Latent heat is the energy required to change the state of a substance, with no change in temperature."
+     ]
+    }
+   ]
+  }
+ ]
+}

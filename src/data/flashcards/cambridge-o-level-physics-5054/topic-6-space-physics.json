@@ -1,0 +1,47 @@
+{
+ "chapterTitle": "topic-6-space-physics",
+ "sections": [
+  {
+   "title": "The Earth and orbital speed",
+   "spec": "6.1.1: 1, 2",
+   "cards": [
+    {
+     "q": [
+      "Define: Average orbital speed"
+     ],
+     "a": [
+      "Average orbital speed is the distance travelled in one orbit divided by the time for one orbit."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Sun and the life cycle of stars",
+   "spec": "6.2.1: 1, 2; 6.2.2: 1, 2",
+   "cards": [
+    {
+     "q": [
+      "Define: light-year"
+     ],
+     "a": [
+      "A light-year is the distance travelled by light in a vacuum in one year."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Universe and redshift",
+   "spec": "6.2.3: 1–4",
+   "cards": [
+    {
+     "q": [
+      "Define: Redshift"
+     ],
+     "a": [
+      "Redshift is an increase in the observed wavelength of electromagnetic radiation from receding stars and galaxies."
+     ]
+    }
+   ]
+  }
+ ]
+}

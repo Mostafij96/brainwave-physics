@@ -294,7 +294,7 @@ export const SPECS: Spec[] = [
     name: 'Cambridge O Level Physics',
     code: '5054',
     status: 'live',
-    blurb: 'Six topics in syllabus order. More topics are being added.',
+    blurb: 'Six topics in syllabus order, from motion and forces to space physics.',
     units: cambridge5054Units,
   },
   // ---------- A Level ----------
