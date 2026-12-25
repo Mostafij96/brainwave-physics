@@ -53,26 +53,31 @@ document.querySelector('[data-print]')?.addEventListener('click', () => {
 function quiz() {
   const root = document.querySelector('.lesson-prose');
   if (!root) return;
-  const answers = new Map<string, { letter: string; why: string }>();
-  const questions: { num: string; options: HTMLElement[]; block: HTMLElement }[] = [];
-  let zone: 'none' | 'questions' | 'solutions' = 'none';
+  // past-paper and practice questions are numbered separately, so keep two answer keys
+  type Set_ = 'practice' | 'past';
+  const answers: Record<Set_, Map<string, { letter: string; why: string }>> = { practice: new Map(), past: new Map() };
+  const questions: { set: Set_; num: string; options: HTMLElement[]; block: HTMLElement }[] = [];
+  let zone: Set_ | 'none' | 'solutions' = 'none';
   let num = '';
 
   for (const el of Array.from(root.children) as HTMLElement[]) {
     if (el.tagName === 'H2') {
       const t = el.textContent || '';
-      if (/^\s*solutions/i.test(t)) zone = 'solutions';
-      else zone = /multiple-choice|extra practice|practice questions/i.test(t) && !/past/i.test(t) ? 'questions' : 'none';
+      if (/^\s*(worked\s+)?solutions/i.test(t)) zone = 'solutions';
+      else if (/past[- ]paper/i.test(t)) zone = 'past';
+      else zone = /multiple-choice|extra practice|practice questions|independent practice/i.test(t) ? 'practice' : 'none';
+      num = '';
       continue;
     }
     if (zone === 'solutions') {
+      const set: Set_ = /past[- ]paper/i.test(el.querySelector('summary')?.textContent || '') ? 'past' : 'practice';
       el.querySelectorAll('p').forEach((p) => {
-        const m = (p.textContent || '').match(/^\s*(\d{1,2})\s*\.?\s+([A-D])\s*[.,]/);
-        if (m) answers.set(m[1], { letter: m[2], why: p.innerHTML });
+        const m = (p.textContent || '').match(/^\s*(\d{1,2})\s*\.?\s+([A-D])(?=\s*[.,✓]|\s*$)/);
+        if (m && !answers[set].has(m[1])) answers[set].set(m[1], { letter: m[2], why: p.innerHTML });
       });
       continue;
     }
-    if (zone !== 'questions') continue;
+    if (zone === 'none') continue;
     const q = el.tagName === 'P' && (el.textContent || '').match(/^\s*(\d{1,2})[.\s]/);
     if (q) num = q[1];
     let options: HTMLElement[] = [];
@@ -82,21 +87,21 @@ function quiz() {
       if (cells.length === 4 && cells.every((c) => /^\s*[A-D]\s/.test(c.textContent || ''))) options = cells;
     }
     if (options.length && num) {
-      questions.push({ num, options, block: el });
+      questions.push({ set: zone, num, options, block: el });
       num = '';
     }
   }
 
   let right = 0;
   let tried = 0;
-  const usable = questions.filter((q) => answers.has(q.num));
+  const usable = questions.filter((q) => answers[q.set].has(q.num));
   if (!usable.length) return;
   const score = document.createElement('p');
   score.className = 'quiz-feedback no-print';
   score.setAttribute('aria-live', 'polite');
 
-  for (const { num, options, block } of usable) {
-    const answer = answers.get(num)!;
+  for (const { set, num, options, block } of usable) {
+    const answer = answers[set].get(num)!;
     options.forEach((opt) => {
       opt.classList.add('quiz-option');
       opt.tabIndex = 0;

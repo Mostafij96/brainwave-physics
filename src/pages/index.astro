@@ -7,16 +7,17 @@ const lessons = await getCollection('lessons');
 const count = (spec: string) => lessons.filter((l) => l.data.course === spec).length;
 const linear = count('edexcel-igcse-physics-4ph1');
 const modular = count('edexcel-igcse-modular');
+const cambridge = count('cambridge-o-level-physics-5054');
 
 const paths = [
-  { icon: '🎓', title: 'O Level / IGCSE Physics', href: url('o-level/'), text: `Edexcel: ${linear} Linear and ${modular} Modular lessons. Cambridge O Level 5054 is being added.` },
+  { icon: '🎓', title: 'O Level / IGCSE Physics', href: url('o-level/'), text: `Edexcel: ${linear} Linear and ${modular} Modular lessons. Cambridge 5054: ${cambridge} lessons so far.` },
   { icon: '🚀', title: 'A Level Physics', href: url('a-level/'), text: 'Cambridge and Edexcel A Level courses are coming soon.' },
   { icon: '👩‍🏫', title: 'Resources for Physics Teachers', href: url('teachers/'), text: 'Free lesson plans and samples, with editable teaching packs.' },
 ];
 const courses = [
   { name: 'Edexcel IGCSE Physics (Linear)', code: '4PH1', note: `${linear} lessons`, href: url('o-level/edexcel-igcse-physics-4ph1/') },
   { name: 'Edexcel IGCSE Physics (Modular)', code: '4XPH1', note: `${modular} lessons`, href: url('o-level/edexcel-igcse-modular/') },
-  { name: 'Cambridge O Level Physics', code: '5054', note: 'Syllabus outline · lessons coming soon', href: url('o-level/cambridge-o-level-physics-5054/') },
+  { name: 'Cambridge O Level Physics', code: '5054', note: `${cambridge} lessons · Topic 1`, href: url('o-level/cambridge-o-level-physics-5054/') },
 ];
 const features = [
   { title: 'Clear explanations', text: 'Lessons in simple English, in syllabus order, with diagrams and equations.' },
@@ -33,7 +34,7 @@ const features = [
           Understand Physics. Master the Concepts. <span class="text-sky">Excel in Exams.</span>
         </h1>
         <p class="mt-5 max-w-lg text-lg text-ink/75">
-          Free, structured Physics lessons for Edexcel students, with Cambridge lessons on the way. Learn through clear
+          Free, structured Physics lessons for Cambridge and Edexcel students. Learn through clear
           explanations, worked examples, practical guidance and exam-style questions.
         </p>
         <div class="mt-8 flex flex-wrap gap-3">

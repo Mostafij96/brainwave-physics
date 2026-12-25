@@ -1,6 +1,7 @@
 ---
 // Free files live in public/teachers/<spec>/.
 // Paid files are deliberately NOT in this project: the GitHub repository is public.
+import fs from 'node:fs';
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { SITE } from '../../config';
@@ -19,14 +20,16 @@ const free = [
   { icon: '🗓️', title: 'Full-syllabus lesson plan', type: 'Word, editable', file: 'lesson-plan.docx' },
   { icon: '📘', title: 'Sample lecture notes (Topic 1, Lesson 1)', type: 'Word, editable', file: 'sample-lecture-notes.docx' },
   { icon: '🖥️', title: 'Sample slides (Topic 1)', type: 'PowerPoint, editable', file: 'sample-slides.pptx' },
-];
+].filter((f) => fs.existsSync(`public/teachers/${spec.slug}/${f.file}`));
 const paid = [
   { icon: '📚', title: `Editable lecture notes: all ${lectures.length} lessons`, text: 'Word files you can adapt, with worked examples, practice and solutions.' },
   { icon: '🖥️', title: 'Slides for every topic', text: 'Editable PowerPoint files for classroom teaching.' },
   { icon: '❓', title: 'Topic-wise question bank', text: 'Chapter-by-chapter questions for homework and class tests.' },
   { icon: '🧪', title: 'Mock tests', text: 'Full mock examination papers with answer sheets.' },
   { icon: '✅', title: 'Worksheets and marking schemes', text: 'Worksheets with marking schemes and worked solutions.' },
-];
+]
+  // only list slides and mock tests where they exist today
+  .filter((p) => spec.board === 'Edexcel' || p.icon === '📚' || p.icon === '❓');
 ---
 
 <Base

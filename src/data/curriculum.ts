@@ -237,6 +237,24 @@ const edexcelLinearUnits: Unit[] = [
   },
 ];
 
+// Cambridge O Level 5054: chapters without lesson files show as "Coming soon".
+const cambridge5054Units: Unit[] = [
+  {
+    n: 1,
+    slug: 'all-topics',
+    title: 'Topics 1–6',
+    subtitle: 'Cambridge O Level 5054 · 2026–2028 syllabus',
+    chapters: [
+      { n: 1, slug: 'topic-1-motion-forces-and-energy', title: 'Motion, Forces and Energy', emoji: '🚗', color: 'sky', spec: '1', blurb: 'Measurement, vectors, motion, forces, momentum, energy and pressure.' },
+      { n: 2, slug: 'topic-2-thermal-physics', title: 'Thermal Physics', emoji: '🌡️', color: 'coral', spec: '2', blurb: 'The particle model, gas pressure, thermal properties and energy transfer.' },
+      { n: 3, slug: 'topic-3-waves', title: 'Waves', emoji: '🌊', color: 'mint', spec: '3', blurb: 'Wave properties, light, the electromagnetic spectrum and sound.' },
+      { n: 4, slug: 'topic-4-electricity-and-magnetism', title: 'Electricity and Magnetism', emoji: '⚡', color: 'sun', spec: '4', blurb: 'Charge, circuits, electrical safety, magnetism and electromagnetism.' },
+      { n: 5, slug: 'topic-5-nuclear-physics', title: 'Nuclear Physics', emoji: '☢️', color: 'grape', spec: '5', blurb: 'The nuclear atom and radioactivity.' },
+      { n: 6, slug: 'topic-6-space-physics', title: 'Space Physics', emoji: '🔭', color: 'sky', spec: '6', blurb: 'The Earth, the Solar System, stars and the Universe.' },
+    ],
+  },
+];
+
 export const SPECS: Spec[] = [
   // ---------- O Level ----------
   {
@@ -275,10 +293,9 @@ export const SPECS: Spec[] = [
     slug: 'cambridge-o-level-physics-5054',
     name: 'Cambridge O Level Physics',
     code: '5054',
-    status: 'soon',
-    outline: true,
-    blurb: 'Cambridge O Level Physics.',
-    units: [],
+    status: 'live',
+    blurb: 'Syllabus order. Topic 1 is ready; more topics are being added.',
+    units: cambridge5054Units,
   },
   // ---------- A Level ----------
   {

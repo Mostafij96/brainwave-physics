@@ -70,11 +70,17 @@ const mini =
                 <span class="block text-sm">Coming soon</span>
               </div>
             )
-          ) : (
+          ) : res.cards > 0 || res.mcq || res.exam ? (
             <a href={chapterRes} class="min-w-0 flex-1 hover:text-sky">
               <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · Spec {c.spec}</span>
               <span class="block font-display text-lg font-extrabold leading-tight">{c.title}</span>
             </a>
+          ) : (
+            <div class="min-w-0 flex-1 opacity-60">
+              <span class="block text-xs font-extrabold text-ink/50">Chapter {c.n} · Spec {c.spec}</span>
+              <span class="block font-display text-lg font-extrabold leading-tight">{c.title}</span>
+              <span class="block text-sm">Coming soon</span>
+            </div>
           )}
 
           {mode === 'learn' && (res.cards > 0 || res.mcq || res.exam) && (
