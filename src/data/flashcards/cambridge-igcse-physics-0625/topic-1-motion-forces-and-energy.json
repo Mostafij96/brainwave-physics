@@ -1,0 +1,361 @@
+{
+ "chapterTitle": "topic-1-motion-forces-and-energy",
+ "sections": [
+  {
+   "title": "Scalars and vectors",
+   "spec": "1.1 (points 4 to 7), Supplement",
+   "cards": [
+    {
+     "q": [
+      "Define: scalar"
+     ],
+     "a": [
+      "A scalar quantity has magnitude (size) only."
+     ]
+    },
+    {
+     "q": [
+      "Define: vector"
+     ],
+     "a": [
+      "A vector quantity has magnitude and direction."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Speed and velocity",
+   "spec": "1.2 (points 1 to 3), Core",
+   "cards": [
+    {
+     "q": [
+      "Define: Speed"
+     ],
+     "a": [
+      "Speed is the distance travelled per unit time."
+     ]
+    },
+    {
+     "q": [
+      "Define: Velocity"
+     ],
+     "a": [
+      "Velocity is speed in a given direction."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Acceleration",
+   "spec": "1.2 (points 9 to 12), Supplement",
+   "cards": [
+    {
+     "q": [
+      "Define: Acceleration"
+     ],
+     "a": [
+      "Acceleration is the change in velocity per unit time."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Free fall and terminal velocity",
+   "spec": "1.2 (point 8 Core, point 13 Supplement)",
+   "cards": [
+    {
+     "q": [
+      "Define: acceleration of free fall"
+     ],
+     "a": [
+      "The acceleration of free fall g near the surface of the Earth is approximately constant and is about 9.8 m/s²."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mass, weight and gravitational field",
+   "spec": "1.3 (points 1 to 4 Core, point 5 Supplement)",
+   "cards": [
+    {
+     "q": [
+      "Define: Mass"
+     ],
+     "a": [
+      "Mass is a measure of the quantity of matter in an object at rest relative to the observer."
+     ]
+    },
+    {
+     "q": [
+      "Define: gravitational field"
+     ],
+     "a": [
+      "A gravitational field is a region in which a mass experiences a force due to gravitational attraction."
+     ]
+    },
+    {
+     "q": [
+      "Define: Gravitational field strength"
+     ],
+     "a": [
+      "Gravitational field strength g is the force per unit mass."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Density and floating",
+   "spec": "1.4 (points 1 to 3 Core, point 4 Supplement)",
+   "cards": [
+    {
+     "q": [
+      "Define: Density"
+     ],
+     "a": [
+      "Density is the mass per unit volume."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Friction and drag",
+   "spec": "1.5.1 (points 6 to 8), Core",
+   "cards": [
+    {
+     "q": [
+      "Define: Friction"
+     ],
+     "a": [
+      "Friction is a force that may impede (oppose) motion and produce heating."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stretching and springs",
+   "spec": "1.5.1 (points 1 and 2 Core, points 9 and 10 Supplement)",
+   "cards": [
+    {
+     "q": [
+      "Define: Extension"
+     ],
+     "a": [
+      "Extension = stretched length − original length."
+     ]
+    },
+    {
+     "q": [
+      "Define: spring constant"
+     ],
+     "a": [
+      "The spring constant k is the force per unit extension."
+     ]
+    },
+    {
+     "q": [
+      "Define: limit of proportionality"
+     ],
+     "a": [
+      "The limit of proportionality is the point up to which the extension is directly proportional to the load. Beyond it the graph is no longer a straight line."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Turning effect of forces",
+   "spec": "1.5.2 (points 1 to 3), Core",
+   "cards": [
+    {
+     "q": [
+      "Define: moment"
+     ],
+     "a": [
+      "The moment of a force is a measure of its turning effect."
+     ]
+    },
+    {
+     "q": [
+      "Define: perpendicular"
+     ],
+     "a": [
+      "moment = force × perpendicular distance from the pivot."
+     ]
+    },
+    {
+     "q": [
+      "Define: equilibrium"
+     ],
+     "a": [
+      "For an object in equilibrium, the sum of the clockwise moments about a pivot equals the sum of the anticlockwise moments about the same pivot."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Equilibrium and moments",
+   "spec": "1.5.2 (point 4 Core, points 5 and 6 Supplement)",
+   "cards": [
+    {
+     "q": [
+      "Define: equilibrium"
+     ],
+     "a": [
+      "An object is in equilibrium when there is no resultant force and no resultant moment on it."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Centre of gravity and stability",
+   "spec": "1.5.3 (points 1 to 3), Core",
+   "cards": [
+    {
+     "q": [
+      "Define: centre of gravity"
+     ],
+     "a": [
+      "The centre of gravity of an object is the point through which its whole weight may be taken to act."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Momentum and impulse",
+   "spec": "1.6 (points 1, 2 and 4), Supplement",
+   "cards": [
+    {
+     "q": [
+      "Define: Momentum"
+     ],
+     "a": [
+      "Momentum is mass × velocity."
+     ]
+    },
+    {
+     "q": [
+      "Define: Impulse"
+     ],
+     "a": [
+      "Impulse is force × time for which the force acts. It equals the change in momentum."
+     ]
+    },
+    {
+     "q": [
+      "Define: Resultant force"
+     ],
+     "a": [
+      "Resultant force is the change in momentum per unit time."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conservation of momentum",
+   "spec": "1.6 (point 3), Supplement",
+   "cards": [
+    {
+     "q": [
+      "Define: total momentum before"
+     ],
+     "a": [
+      "When no external resultant force acts, the total momentum before a collision equals the total momentum after it."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Energy stores and transfers",
+   "spec": "1.7.1 (points 1 to 3), Core",
+   "cards": [
+    {
+     "q": [
+      "Define: Principle of conservation of energy"
+     ],
+     "a": [
+      "Principle of conservation of energy: energy cannot be created or destroyed. It is only transferred from one store to another, so the total stays the same."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Work and power",
+   "spec": "1.7.2 (points 1 and 2) and 1.7.4 (point 1), Core",
+   "cards": [
+    {
+     "q": [
+      "Define: Work done"
+     ],
+     "a": [
+      "Work done = force × distance moved in the direction of the force. One joule is the work done when a force of 1 N moves 1 m."
+     ]
+    },
+    {
+     "q": [
+      "Define: Power"
+     ],
+     "a": [
+      "Power is the work done per unit time. It is also the energy transferred per unit time."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Energy resources",
+   "spec": "1.7.3 (points 1 and 2 Core, points 4 to 6 Supplement)",
+   "cards": [
+    {
+     "q": [
+      "Define: renewable"
+     ],
+     "a": [
+      "A renewable source is replaced naturally as quickly as it is used."
+     ]
+    },
+    {
+     "q": [
+      "Define: non-renewable"
+     ],
+     "a": [
+      "A non-renewable source is used up much faster than it can be replaced, so it will run out."
+     ]
+    },
+    {
+     "q": [
+      "Define: Nuclear fusion"
+     ],
+     "a": [
+      "Nuclear fusion: small nuclei join to form a larger nucleus, releasing energy. Fusion releases the energy of the Sun."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Efficiency",
+   "spec": "1.7.3 (point 3 Core, point 7 Supplement)",
+   "cards": [
+    {
+     "q": [
+      "Define: Efficiency"
+     ],
+     "a": [
+      "Efficiency = useful energy output ÷ total energy input (× 100%). It is also useful power output ÷ total power input (× 100%)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pressure",
+   "spec": "1.8 (points 1 and 2), Core",
+   "cards": [
+    {
+     "q": [
+      "Define: Pressure"
+     ],
+     "a": [
+      "Pressure is the force per unit area."
+     ]
+    }
+   ]
+  }
+ ]
+}

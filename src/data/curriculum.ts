@@ -256,6 +256,23 @@ const cambridge5054Units: Unit[] = [
   },
 ];
 
+const cambridge0625Units: Unit[] = [
+  {
+    n: 1,
+    slug: 'all-topics',
+    title: 'Topics 1–6',
+    subtitle: 'Cambridge IGCSE 0625 · Core and Supplement',
+    chapters: [
+      { n: 1, slug: 'topic-1-motion-forces-and-energy', title: 'Motion, Forces and Energy', emoji: '🚗', color: 'sky', spec: '1', blurb: 'Measurement, motion, forces, moments, momentum, energy and pressure.' },
+      { n: 2, slug: 'topic-2-thermal-physics', title: 'Thermal Physics', emoji: '🌡️', color: 'coral', spec: '2', blurb: 'The particle model, thermal properties and energy transfer.' },
+      { n: 3, slug: 'topic-3-waves', title: 'Waves', emoji: '🌊', color: 'mint', spec: '3', blurb: 'Wave properties, light, the electromagnetic spectrum and sound.' },
+      { n: 4, slug: 'topic-4-electricity-and-magnetism', title: 'Electricity and Magnetism', emoji: '⚡', color: 'sun', spec: '4', blurb: 'Magnetism, circuits, electrical safety and electromagnetic effects.' },
+      { n: 5, slug: 'topic-5-nuclear-physics', title: 'Nuclear Physics', emoji: '☢️', color: 'grape', spec: '5', blurb: 'The nuclear atom and radioactivity.' },
+      { n: 6, slug: 'topic-6-space-physics', title: 'Space Physics', emoji: '🔭', color: 'sky', spec: '6', blurb: 'The Earth, the Solar System, stars and the Universe.' },
+    ],
+  },
+];
+
 export const SPECS: Spec[] = [
   // ---------- O Level ----------
   {
@@ -284,9 +301,9 @@ export const SPECS: Spec[] = [
     slug: 'cambridge-igcse-physics-0625',
     name: 'Cambridge IGCSE Physics',
     code: '0625',
-    status: 'soon',
-    blurb: 'Cambridge IGCSE Physics.',
-    units: [],
+    status: 'live',
+    blurb: 'Core and Supplement notes, topic by topic. Topic 1 is ready; Topics 2–6 are coming.',
+    units: cambridge0625Units,
   },
   {
     level: 'o-level',
