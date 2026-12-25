@@ -1,12 +1,12 @@
 ---
 title: "Exam questions"
-description: "Exam questions: Edexcel IGCSE Physics (4PH1) Topic 2, Lesson 11, specification points of this topic. Notes, worked examples and practice questions."
+description: "Exam questions: Edexcel IGCSE Physics (4PH1) Topic 2, Lesson 11. Notes, worked examples and practice questions."
 course: edexcel-igcse-physics-4ph1
 unit: 1
 chapter: 2
 chapterTitle: "electricity"
 order: 11
-specRange: "points of this topic"
+specRange: ""
 kind: exam
 minutes: 15
 ---

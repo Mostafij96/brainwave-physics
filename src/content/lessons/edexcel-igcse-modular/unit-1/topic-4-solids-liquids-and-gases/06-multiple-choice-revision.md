@@ -1,12 +1,12 @@
 ---
 title: "Multiple-choice revision"
-description: "Multiple-choice revision: Edexcel IGCSE Physics (4XPH1) Topic 4, Lesson 6, specification points of this topic. Notes, worked examples and practice questions."
+description: "Multiple-choice revision: Edexcel IGCSE Physics (4XPH1) Topic 4, Lesson 6. Notes, worked examples and practice questions."
 course: edexcel-igcse-modular
 unit: 1
 chapter: 4
 chapterTitle: "solids liquids and gases"
 order: 6
-specRange: "points of this topic"
+specRange: ""
 kind: mcq
 minutes: 7
 ---

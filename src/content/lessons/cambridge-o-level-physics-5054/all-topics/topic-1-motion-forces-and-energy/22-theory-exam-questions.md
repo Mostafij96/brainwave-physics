@@ -1,12 +1,12 @@
 ---
 title: "Theory exam questions"
-description: "Theory exam questions: Cambridge O Level Physics (5054) Topic 1, Lesson 22, specification All of 1.1–1.8. Notes, worked examples and practice questions."
+description: "Theory exam questions: Cambridge O Level Physics (5054) Topic 1, Lesson 22, specification 1.1–1.8. Notes, worked examples and practice questions."
 course: cambridge-o-level-physics-5054
 unit: 1
 chapter: 1
 chapterTitle: "motion forces and energy"
 order: 22
-specRange: "All of 1.1–1.8"
+specRange: "1.1–1.8"
 kind: lesson
 minutes: 7
 ---

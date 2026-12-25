@@ -422,3 +422,24 @@ a.nav-spec:hover {
 .lesson-prose td.quiz-option, .lesson-prose th.quiz-option { border: 2px solid #d6e0f5 !important; }
 .lesson-prose td.quiz-option.is-right, .lesson-prose th.quiz-option.is-right { border-color: #15803d !important; }
 .lesson-prose td.quiz-option.is-wrong, .lesson-prose th.quiz-option.is-wrong { border-color: #c2413b !important; }
+
+/* ---------- Narrow screens: long equations and tables scroll inside their own box ---------- */
+.lesson-prose p:has(math),
+.lesson-prose li:has(math) {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.2rem;
+}
+.lesson-prose .callout,
+.lesson-prose .working > div,
+.lesson-prose .answer,
+.lesson-prose details.markscheme > div {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.lesson-prose { overflow-wrap: break-word; }
+.lesson-prose table { max-width: 100%; }
+@media (max-width: 639px) {
+  .lesson-prose .working { grid-template-columns: minmax(0, 1fr); }
+}

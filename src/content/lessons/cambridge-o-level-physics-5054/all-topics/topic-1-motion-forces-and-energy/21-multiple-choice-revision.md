@@ -1,12 +1,12 @@
 ---
 title: "Multiple-choice revision"
-description: "Multiple-choice revision: Cambridge O Level Physics (5054) Topic 1, Lesson 21, specification All of 1.1–1.8. Notes, worked examples and practice questions."
+description: "Multiple-choice revision: Cambridge O Level Physics (5054) Topic 1, Lesson 21, specification 1.1–1.8. Notes, worked examples and practice questions."
 course: cambridge-o-level-physics-5054
 unit: 1
 chapter: 1
 chapterTitle: "motion forces and energy"
 order: 21
-specRange: "All of 1.1–1.8"
+specRange: "1.1–1.8"
 kind: mcq
 minutes: 8
 ---

@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://mostafij96.github.io/brainwave-physics/sitemap-index.xml

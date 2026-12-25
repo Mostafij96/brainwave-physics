@@ -1,12 +1,12 @@
 ---
 title: "Exam questions"
-description: "Exam questions: Edexcel IGCSE Physics (4XPH1) Topic 9, Lesson 9, specification points of this topic. Notes, worked examples and practice questions."
+description: "Exam questions: Edexcel IGCSE Physics (4XPH1) Topic 9, Lesson 9. Notes, worked examples and practice questions."
 course: edexcel-igcse-modular
 unit: 2
 chapter: 9
 chapterTitle: "astrophysics"
 order: 9
-specRange: "points of this topic"
+specRange: ""
 kind: exam
 minutes: 17
 ---

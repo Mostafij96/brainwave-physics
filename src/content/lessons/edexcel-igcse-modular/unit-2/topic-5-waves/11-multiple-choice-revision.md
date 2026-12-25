@@ -1,12 +1,12 @@
 ---
 title: "Multiple-choice revision"
-description: "Multiple-choice revision: Edexcel IGCSE Physics (4XPH1) Topic 5, Lesson 11, specification points of this topic. Notes, worked examples and practice questions."
+description: "Multiple-choice revision: Edexcel IGCSE Physics (4XPH1) Topic 5, Lesson 11. Notes, worked examples and practice questions."
 course: edexcel-igcse-modular
 unit: 2
 chapter: 5
 chapterTitle: "waves"
 order: 11
-specRange: "points of this topic"
+specRange: ""
 kind: mcq
 minutes: 11
 ---

@@ -1,12 +1,12 @@
 ---
 title: "Multiple-choice revision"
-description: "Multiple-choice revision: Edexcel IGCSE Physics (4PH1) Topic 7, Lesson 9, specification points of this topic. Notes, worked examples and practice questions."
+description: "Multiple-choice revision: Edexcel IGCSE Physics (4PH1) Topic 7, Lesson 9. Notes, worked examples and practice questions."
 course: edexcel-igcse-physics-4ph1
 unit: 1
 chapter: 7
 chapterTitle: "radioactivity and particles"
 order: 9
-specRange: "points of this topic"
+specRange: ""
 kind: mcq
 minutes: 9
 ---

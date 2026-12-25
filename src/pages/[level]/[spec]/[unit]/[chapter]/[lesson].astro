@@ -54,10 +54,10 @@ const body = (entry.body ?? '')
       <a href={url(`${base}/`)} class="hover:text-sky">Chapter {chapter.n}: {chapter.title}</a>
     </nav>
 
-    <div class="lesson-grid mt-6 grid gap-8 lg:grid-cols-[17rem_minmax(0,1fr)]">
+    <div class="lesson-grid mt-6 grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[17rem_minmax(0,1fr)]">
       <!-- Chapter contents -->
       <aside class="lg:sticky lg:top-24 lg:self-start">
-        <details class="card p-4 lg:open:block" open>
+        <details class="card p-4" data-chapter-list>
           <summary class="cursor-pointer list-none font-display text-sm font-extrabold lg:cursor-default">
             {chapter.emoji} Chapter {chapter.n}: {chapter.title} <span class="lg:hidden">▾</span>
           </summary>
@@ -85,6 +85,9 @@ const body = (entry.body ?? '')
             </a>
           )}
         </details>
+        <script is:inline>
+          if (matchMedia('(min-width: 1024px)').matches) document.querySelector('[data-chapter-list]').open = true;
+        </script>
       </aside>
 
       <!-- Lesson -->

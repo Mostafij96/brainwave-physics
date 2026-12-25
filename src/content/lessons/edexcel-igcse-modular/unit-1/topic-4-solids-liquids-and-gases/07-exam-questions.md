@@ -1,12 +1,12 @@
 ---
 title: "Exam questions"
-description: "Exam questions: Edexcel IGCSE Physics (4XPH1) Topic 4, Lesson 7, specification points of this topic. Notes, worked examples and practice questions."
+description: "Exam questions: Edexcel IGCSE Physics (4XPH1) Topic 4, Lesson 7. Notes, worked examples and practice questions."
 course: edexcel-igcse-modular
 unit: 1
 chapter: 4
 chapterTitle: "solids liquids and gases"
 order: 7
-specRange: "points of this topic"
+specRange: ""
 kind: exam
 minutes: 13
 ---
