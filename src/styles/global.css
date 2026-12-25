@@ -443,3 +443,17 @@ a.nav-spec:hover {
 @media (max-width: 639px) {
   .lesson-prose .working { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- Contents highlight and equation blocks ---------- */
+.toc a[aria-current] { background: var(--color-sky-soft); color: var(--color-sky); box-shadow: inset 3px 0 0 var(--color-sky); }
+.lesson-prose p.equation {
+  margin: 0.9rem 0;
+  padding: 0.7rem 1rem;
+  border-left: 4px solid var(--color-sky);
+  border-radius: 0 0.85rem 0.85rem 0;
+  background: #eef6fb;
+  text-align: center;
+}
+.lesson-prose .working p.equation,
+.lesson-prose .callout p.equation { margin: 0.4rem 0; padding: 0.35rem 0.6rem; text-align: left; }
+.lesson-prose .callout-formula p.equation { text-align: center; border-left: 0; background: white; }

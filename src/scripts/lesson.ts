@@ -136,3 +136,26 @@ function quiz() {
   }
 }
 quiz();
+
+// ---------- highlight the current section in "On this page" ----------
+const spy = document.querySelector<HTMLElement>('[data-spy]');
+if (spy) {
+  const links = Array.from(spy.querySelectorAll<HTMLAnchorElement>('a'));
+  const targets = links.map((a) => document.getElementById(a.hash.slice(1)));
+  let current: HTMLAnchorElement | undefined;
+  const update = () => {
+    let i = 0;
+    targets.forEach((el, n) => {
+      if (el && el.getBoundingClientRect().top < 140) i = n;
+    });
+    const next = links[i];
+    if (next === current) return;
+    current?.removeAttribute('aria-current');
+    next.setAttribute('aria-current', 'location');
+    current = next;
+    const box = next.parentElement!;
+    box.scrollTop = next.offsetTop - box.offsetTop - box.clientHeight / 2;
+  };
+  addEventListener('scroll', update, { passive: true });
+  update();
+}
