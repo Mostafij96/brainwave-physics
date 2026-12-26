@@ -1,7 +1,7 @@
 ---
 import Base from '../../../../../../layouts/Base.astro';
 import { COLORS, LEVELS, allChapters, specLabel } from '../../../../../../data/curriculum';
-import { resourcesFor } from '../../../../../../lib/resources';
+import { resourcesFor, getMcqDeck, mcqCount } from '../../../../../../lib/resources';
 import { url } from '../../../../../../lib/url';
 
 export async function getStaticPaths() {
@@ -16,6 +16,7 @@ export async function getStaticPaths() {
 
 const { spec, unit, chapter, res } = Astro.props;
 const col = COLORS[chapter.color];
+const mcqCards = mcqCount(getMcqDeck(spec.slug, chapter.slug));
 const info = LEVELS[spec.level];
 const root = `resources/${spec.level}/${spec.slug}/${unit.slug}/${chapter.slug}`;
 ---
@@ -50,6 +51,16 @@ const root = `resources/${spec.level}/${spec.slug}/${unit.slug}/${chapter.slug}`
           <span class="flex-1">
             <span class="block text-lg font-extrabold leading-tight">Flashcards</span>
             <span class="mt-1 block text-sm text-ink/60">{res.cards} cards · flip, shuffle and track what you know</span>
+          </span>
+          <span class="text-2xl text-ink/30">→</span>
+        </a>
+      )}
+      {mcqCards > 0 && (
+        <a href={url(`${root}/mcq-cards/`)} class="card flex items-center gap-4 bg-sun-soft p-5">
+          <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-white text-2xl">❓</span>
+          <span class="flex-1">
+            <span class="block text-lg font-extrabold leading-tight">Multiple-choice cards</span>
+            <span class="mt-1 block text-sm text-ink/60">{mcqCards} past-paper questions · answer and check instantly</span>
           </span>
           <span class="text-2xl text-ink/30">→</span>
         </a>

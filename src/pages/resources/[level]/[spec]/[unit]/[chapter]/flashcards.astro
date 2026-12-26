@@ -1,7 +1,7 @@
 ---
 import Base from '../../../../../../layouts/Base.astro';
 import { COLORS, LEVELS, allChapters } from '../../../../../../data/curriculum';
-import { getDeck, cardCount } from '../../../../../../lib/resources';
+import { getDeck, cardCount, getMcqDeck } from '../../../../../../lib/resources';
 import { url } from '../../../../../../lib/url';
 
 export function getStaticPaths() {
@@ -51,6 +51,13 @@ const payload = JSON.stringify({
       </p>
     </div>
 
+    {getMcqDeck(spec.slug, chapter.slug) && (
+      <p class="mt-4 flex flex-wrap gap-2">
+        <span class="btn bg-ink px-4 py-2 text-sm text-white" aria-current="page">🃏 Definition cards</span>
+        <a href={url(`${resRoot}/mcq-cards/`)} class="btn border-2 border-[#d6e0f5] bg-white px-4 py-2 text-sm">✅ Multiple-choice cards</a>
+      </p>
+    )}
+
     <!-- Controls -->
     <div class="mt-6 flex flex-wrap items-center gap-3">
       <label class="sr-only" for="fc-section">Section</label>
@@ -67,7 +74,7 @@ const payload = JSON.stringify({
 
     <!-- Progress -->
     <p class="mt-5 rounded-2xl bg-white px-4 py-3 text-base text-ink">
-      <strong>How progress is counted:</strong> the bar fills only when you press <strong>✓ Know it</strong>, out of all {total}
+      <strong>How progress is counted:</strong> the bar fills only when you press <strong>✓ Know it</strong>, out of all {total}{' '}
       cards in this chapter. <strong>✗ Review</strong> saves a card to practise again. Flipping or moving between cards does
       not count. Your marks stay in this browser on this device.
     </p>

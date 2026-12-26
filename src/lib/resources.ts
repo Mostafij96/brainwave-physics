@@ -35,3 +35,22 @@ export const resourcesFor = async (specSlug: string, chapterSlug: string): Promi
   const slugOf = (kind: string) => lessons.find((l) => l.data.kind === kind)?.id.split('/')[3];
   return { deck, cards: cardCount(deck), mcq: slugOf('mcq'), exam: slugOf('exam') };
 };
+
+// Multiple-choice cards (question images): src/data/mcq/<spec>/<chapter>.json
+export interface McqCard {
+  id: string;
+  tier: string;
+  src: string;
+  imgs: { f: string; w: number; h: number }[];
+  a: 'A' | 'B' | 'C' | 'D';
+}
+export interface McqDeck {
+  sections: { title: string; cards: McqCard[] }[];
+}
+const mcqDecks = import.meta.glob<McqDeck>('../data/mcq/*/*.json', { eager: true, import: 'default' });
+
+export const getMcqDeck = (specSlug: string, chapterSlug: string): McqDeck | undefined => {
+  const key = Object.keys(mcqDecks).find((k) => k.endsWith(`/${specSlug}/${chapterSlug}.json`));
+  return key ? mcqDecks[key] : undefined;
+};
+export const mcqCount = (deck?: McqDeck) => (deck ? deck.sections.reduce((n, s) => n + s.cards.length, 0) : 0);
