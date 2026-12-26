@@ -1,0 +1,93 @@
+{
+ "chapterTitle": "topic-5-nuclear-physics",
+ "sections": [
+  {
+   "title": "The atom and the nucleus",
+   "spec": "5.1.1 (points 1 to 3); 5.1.2 (points 1 to 5, 7, 8)",
+   "cards": [
+    {
+     "q": [
+      "Define: Proton number Z"
+     ],
+     "a": [
+      "Proton number Z: number of protons in the nucleus."
+     ]
+    },
+    {
+     "q": [
+      "Define: Nucleon number A"
+     ],
+     "a": [
+      "Nucleon number A: total number of protons and neutrons."
+     ]
+    },
+    {
+     "q": [
+      "Define: Isotopes"
+     ],
+     "a": [
+      "Isotopes: atoms of the same element with the same number of protons but different numbers of neutrons."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fission and fusion",
+   "spec": "5.1.2 (point 6)",
+   "cards": [
+    {
+     "q": [
+      "Define: Nuclear fission"
+     ],
+     "a": [
+      "Nuclear fission is the splitting of a large nucleus into two smaller nuclei."
+     ]
+    },
+    {
+     "q": [
+      "Define: Nuclear fusion"
+     ],
+     "a": [
+      "Nuclear fusion is the joining of two light nuclei to form a heavier nucleus."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Detecting radiation and background",
+   "spec": "5.2.1 (points 1 to 5)",
+   "cards": [
+    {
+     "q": [
+      "Define: Background radiation"
+     ],
+     "a": [
+      "Background radiation is the radiation that is always present, even with no source in the experiment."
+     ]
+    },
+    {
+     "q": [
+      "Define: Count rate"
+     ],
+     "a": [
+      "Count rate is the number of counts per second (or per minute)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Half-life and uses",
+   "spec": "5.2.4 (points 1 to 3)",
+   "cards": [
+    {
+     "q": [
+      "Define: half-life"
+     ],
+     "a": [
+      "The half-life of an isotope is the time taken for half the nuclei of that isotope in a sample to decay."
+     ]
+    }
+   ]
+  }
+ ]
+}

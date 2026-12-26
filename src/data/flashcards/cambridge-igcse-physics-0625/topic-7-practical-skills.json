@@ -1,0 +1,57 @@
+{
+ "chapterTitle": "topic-7-practical-skills",
+ "sections": [
+  {
+   "title": "Readings, apparatus and precision",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: Zero error"
+     ],
+     "a": [
+      "Zero error: the instrument does not read zero when it should."
+     ]
+    },
+    {
+     "q": [
+      "Define: Parallax error"
+     ],
+     "a": [
+      "Parallax error: a wrong reading because the eye is not at right angles to the scale."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Planning an experiment",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: Independent variable"
+     ],
+     "a": [
+      "Independent variable: the one you change."
+     ]
+    },
+    {
+     "q": [
+      "Define: Dependent variable"
+     ],
+     "a": [
+      "Dependent variable: the one you measure."
+     ]
+    },
+    {
+     "q": [
+      "Define: Control variables"
+     ],
+     "a": [
+      "Control variables: the ones you keep the same."
+     ]
+    }
+   ]
+  }
+ ]
+}

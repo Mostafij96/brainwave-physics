@@ -260,8 +260,8 @@ const cambridge0625Units: Unit[] = [
   {
     n: 1,
     slug: 'all-topics',
-    title: 'Topics 1–6',
-    subtitle: 'Cambridge IGCSE 0625 · Core and Supplement',
+    title: 'Topics 1–6 and Practical Skills',
+    subtitle: 'Cambridge IGCSE 0625 · Core and Supplement, with practical skills',
     chapters: [
       { n: 1, slug: 'topic-1-motion-forces-and-energy', title: 'Motion, Forces and Energy', emoji: '🚗', color: 'sky', spec: '1', blurb: 'Measurement, motion, forces, moments, momentum, energy and pressure.' },
       { n: 2, slug: 'topic-2-thermal-physics', title: 'Thermal Physics', emoji: '🌡️', color: 'coral', spec: '2', blurb: 'The particle model, thermal properties and energy transfer.' },
@@ -269,6 +269,7 @@ const cambridge0625Units: Unit[] = [
       { n: 4, slug: 'topic-4-electricity-and-magnetism', title: 'Electricity and Magnetism', emoji: '⚡', color: 'sun', spec: '4', blurb: 'Magnetism, circuits, electrical safety and electromagnetic effects.' },
       { n: 5, slug: 'topic-5-nuclear-physics', title: 'Nuclear Physics', emoji: '☢️', color: 'grape', spec: '5', blurb: 'The nuclear atom and radioactivity.' },
       { n: 6, slug: 'topic-6-space-physics', title: 'Space Physics', emoji: '🔭', color: 'sky', spec: '6', blurb: 'The Earth, the Solar System, stars and the Universe.' },
+      { n: 7, slug: 'topic-7-practical-skills', title: 'Practical Skills (Papers 5 and 6)', emoji: '🧪', color: 'mint', spec: 'Practical papers', blurb: 'Readings, tables, graphs, experiments, errors, planning and practice for the Practical Test and Alternative to Practical.' },
     ],
   },
 ];
@@ -302,7 +303,7 @@ export const SPECS: Spec[] = [
     name: 'Cambridge IGCSE Physics',
     code: '0625',
     status: 'live',
-    blurb: 'Core and Supplement notes, topic by topic. Topic 1 is ready; Topics 2–6 are coming.',
+    blurb: 'Core and Supplement notes for six topics, plus practical skills for Papers 5 and 6.',
     units: cambridge0625Units,
   },
   {

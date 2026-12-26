@@ -1,0 +1,61 @@
+{
+ "chapterTitle": "topic-6-space-physics",
+ "sections": [
+  {
+   "title": "The Earth, the Moon and orbital speed",
+   "spec": "6.1.1 (points 1 to 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: Average orbital speed"
+     ],
+     "a": [
+      "Average orbital speed is the distance travelled in one orbit divided by the time for one orbit."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Sun and other stars",
+   "spec": "6.2.1 (points 1 and 2); 6.2.2 (points 1 and 2)",
+   "cards": [
+    {
+     "q": [
+      "Define: light-year"
+     ],
+     "a": [
+      "A light-year is the distance travelled by light in a vacuum in one year."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Universe and redshift",
+   "spec": "6.2.3 (points 1 to 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: Redshift"
+     ],
+     "a": [
+      "Redshift is an increase in the observed wavelength of electromagnetic radiation from receding stars and galaxies."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Background radiation and the Hubble constant",
+   "spec": "6.2.3 (points 5 to 11)",
+   "cards": [
+    {
+     "q": [
+      "Define: Hubble constant"
+     ],
+     "a": [
+      "The Hubble constant H₀ is the ratio of the speed at which a galaxy is moving away from the Earth to its distance from the Earth."
+     ]
+    }
+   ]
+  }
+ ]
+}

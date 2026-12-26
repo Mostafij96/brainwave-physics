@@ -1,0 +1,157 @@
+{
+ "chapterTitle": "topic-4-electricity-and-magnetism",
+ "sections": [
+  {
+   "title": "Magnetic fields",
+   "spec": "4.1 (points 5 to 9, 11)",
+   "cards": [
+    {
+     "q": [
+      "Define: magnetic field"
+     ],
+     "a": [
+      "A magnetic field is a region in which a magnetic pole experiences a force."
+     ]
+    },
+    {
+     "q": [
+      "Define: direction"
+     ],
+     "a": [
+      "The direction of the field at a point is the direction of the force on a N pole there."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Electric fields",
+   "spec": "4.2.1 (points 8 to 10)",
+   "cards": [
+    {
+     "q": [
+      "Define: electric field"
+     ],
+     "a": [
+      "An electric field is a region in which an electric charge experiences a force."
+     ]
+    },
+    {
+     "q": [
+      "Define: direction"
+     ],
+     "a": [
+      "The direction of a field line at a point is the direction of the force on a positive charge there."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Electric current",
+   "spec": "4.2.2 (points 1 to 6)",
+   "cards": [
+    {
+     "q": [
+      "Define: Electric current"
+     ],
+     "a": [
+      "Electric current is the charge passing a point per unit time."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Electromotive force and potential difference",
+   "spec": "4.2.3 (points 1 to 7)",
+   "cards": [
+    {
+     "q": [
+      "Define: e.m.f"
+     ],
+     "a": [
+      "e.m.f. is the electrical work done by a source in moving unit charge round a complete circuit."
+     ]
+    },
+    {
+     "q": [
+      "Define: p.d"
+     ],
+     "a": [
+      "p.d. is the work done by unit charge passing through a component."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Current–voltage graphs and resistance of wires",
+   "spec": "4.2.4 (points 4, 5)",
+   "cards": [
+    {
+     "q": [
+      "Define: Ohm's law"
+     ],
+     "a": [
+      "Ohm's law: the current in a metal conductor is directly proportional to the p.d. across it, provided its temperature is constant."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Electrical energy, power and cost",
+   "spec": "4.2.5 (points 1 to 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: kilowatt-hour (kW h)"
+     ],
+     "a": [
+      "A kilowatt-hour (kW h) is the energy used by a 1 kW appliance in 1 hour."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Electromagnetic induction",
+   "spec": "4.5.1 (points 1 to 5)",
+   "cards": [
+    {
+     "q": [
+      "Define: cuts magnetic field lines"
+     ],
+     "a": [
+      "An e.m.f. is induced in a conductor when it cuts magnetic field lines, or when the magnetic field through a coil changes."
+     ]
+    },
+    {
+     "q": [
+      "Define: opposes the change"
+     ],
+     "a": [
+      "The induced e.m.f. acts in a direction that opposes the change that produces it."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Force on a current and the d.c. motor",
+   "spec": "4.5.4; 4.5.5",
+   "cards": [
+    {
+     "q": [
+      "Define: Fleming's left-hand rule"
+     ],
+     "a": [
+      "Fleming's left-hand rule: hold thumb, first finger and second finger at right angles."
+     ]
+    },
+    {
+     "q": [
+      "Define: F"
+     ],
+     "a": [
+      "First finger = Field (N to S); seCond finger = Current; thuMb = Motion (force)."
+     ]
+    }
+   ]
+  }
+ ]
+}

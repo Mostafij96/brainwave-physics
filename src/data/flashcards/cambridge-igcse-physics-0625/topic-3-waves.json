@@ -1,0 +1,77 @@
+{
+ "chapterTitle": "topic-3-waves",
+ "sections": [
+  {
+   "title": "Reflection of light",
+   "spec": "3.2.1 (points 1 to 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: normal"
+     ],
+     "a": [
+      "The normal is the line at right angles to the surface where the ray strikes it."
+     ]
+    },
+    {
+     "q": [
+      "Define: Angle of incidence i"
+     ],
+     "a": [
+      "Angle of incidence i: between the incident ray and the normal. Angle of reflection r: between the reflected ray and the normal."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Total internal reflection and optical fibres",
+   "spec": "3.2.2 (points 4, 5, 8, 9)",
+   "cards": [
+    {
+     "q": [
+      "Define: Critical angle"
+     ],
+     "a": [
+      "Critical angle c is the angle of incidence in the denser medium for which the angle of refraction is 90°."
+     ]
+    },
+    {
+     "q": [
+      "Define: Total internal reflection"
+     ],
+     "a": [
+      "Total internal reflection is the reflection of all the light back into the denser medium."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dispersion of light",
+   "spec": "3.2.4 (points 1 to 3)",
+   "cards": [
+    {
+     "q": [
+      "Define: Dispersion"
+     ],
+     "a": [
+      "Dispersion is the splitting of white light into its colours, because each colour is refracted by a different amount."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Speed of sound, echoes and ultrasound",
+   "spec": "3.4 (points 6, 8, 9, 11, 12)",
+   "cards": [
+    {
+     "q": [
+      "Define: Ultrasound"
+     ],
+     "a": [
+      "Ultrasound is sound with a frequency higher than 20 kHz."
+     ]
+    }
+   ]
+  }
+ ]
+}
