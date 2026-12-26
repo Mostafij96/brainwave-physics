@@ -101,7 +101,7 @@ const payload = JSON.stringify({ key: `bw-mcq-${spec.slug}-${chapter.slug}`, img
     <p class="mt-4 text-center text-base font-extrabold text-ink">Keyboard: A B C D = answer · ← → = move</p>
     <p class="mt-2 text-center text-sm text-ink/60">{spec.board === 'Cambridge'
         ? 'Questions are from Cambridge past papers; answers follow the published mark schemes.'
-        : 'Questions are from Pearson Edexcel past papers; answers are worked by Brainwave Physics, not copied from mark schemes.'}{' '}
+        : 'Questions are from Pearson Edexcel past papers. Answers for 2019–2022 follow the published mark schemes; answers for 2023–2025 are worked by Brainwave Physics.'}{' '}
       Tap a picture to enlarge it.</p>
 
     <script id="mq-data" type="application/json" set:html={payload} />
