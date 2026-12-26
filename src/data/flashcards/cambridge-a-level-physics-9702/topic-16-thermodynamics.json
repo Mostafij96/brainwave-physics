@@ -1,0 +1,19 @@
+{
+ "chapterTitle": "topic-16-thermodynamics",
+ "sections": [
+  {
+   "title": "Internal energy",
+   "spec": "16.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Internal energy"
+     ],
+     "a": [
+      "Internal energy: the sum of a random distribution of kinetic and potential energies associated with the molecules of a system."
+     ]
+    }
+   ]
+  }
+ ]
+}

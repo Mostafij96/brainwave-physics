@@ -1,0 +1,85 @@
+{
+ "chapterTitle": "topic-9-electricity",
+ "sections": [
+  {
+   "title": "Electric current",
+   "spec": "9.1 (points 1 to 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: Electric current"
+     ],
+     "a": [
+      "Electric current: a flow of charge carriers."
+     ]
+    },
+    {
+     "q": [
+      "Define: Coulomb"
+     ],
+     "a": [
+      "Coulomb: the charge that passes a point when a current of 1 A flows for 1 s."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Potential difference and power",
+   "spec": "9.2 (points 1 to 3)",
+   "cards": [
+    {
+     "q": [
+      "Define: Potential difference (p.d.)"
+     ],
+     "a": [
+      "Potential difference (p.d.): the energy transferred (from electrical to other forms) per unit charge."
+     ]
+    },
+    {
+     "q": [
+      "Define: Volt"
+     ],
+     "a": [
+      "Volt: one joule per coulomb."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Resistance and I–V characteristics",
+   "spec": "9.3 (points 1 to 4, 7 and 8)",
+   "cards": [
+    {
+     "q": [
+      "Define: Resistance"
+     ],
+     "a": [
+      "Resistance: potential difference per unit current.  R = V/I  (Ω)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Ohm’s law"
+     ],
+     "a": [
+      "Ohm’s law: the current in a metallic conductor is proportional to the p.d. across it, provided the temperature (and other physical conditions) stay constant."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Resistivity",
+   "spec": "9.3 (points 5 and 6)",
+   "cards": [
+    {
+     "q": [
+      "Define: Resistivity ρ"
+     ],
+     "a": [
+      "Resistivity ρ: a property of the material, given by ρ = RA/L.  Unit Ω m."
+     ]
+    }
+   ]
+  }
+ ]
+}

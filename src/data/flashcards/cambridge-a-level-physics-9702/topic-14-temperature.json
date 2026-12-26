@@ -1,0 +1,57 @@
+{
+ "chapterTitle": "topic-14-temperature",
+ "sections": [
+  {
+   "title": "Thermal equilibrium and temperature scales",
+   "spec": "14.1 and 14.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Thermal equilibrium"
+     ],
+     "a": [
+      "Thermal equilibrium: two objects in thermal contact have no net transfer of thermal energy between them. They are then at the same temperature."
+     ]
+    },
+    {
+     "q": [
+      "Define: Thermodynamic scale"
+     ],
+     "a": [
+      "Thermodynamic scale: does not depend on the property of any particular substance. Unit: kelvin (K)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Absolute zero, 0 K"
+     ],
+     "a": [
+      "Absolute zero, 0 K: the lowest possible temperature."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Specific heat capacity and latent heat",
+   "spec": "14.3",
+   "cards": [
+    {
+     "q": [
+      "Define: Specific heat capacity c"
+     ],
+     "a": [
+      "Specific heat capacity c: the thermal energy per unit mass per unit change in temperature (J kg⁻¹ K⁻¹)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Specific latent heat L"
+     ],
+     "a": [
+      "Specific latent heat L: the thermal energy per unit mass needed to change state at constant temperature (J kg⁻¹)."
+     ]
+    }
+   ]
+  }
+ ]
+}

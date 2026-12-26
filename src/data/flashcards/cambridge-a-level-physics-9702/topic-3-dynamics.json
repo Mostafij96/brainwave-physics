@@ -1,0 +1,85 @@
+{
+ "chapterTitle": "topic-3-dynamics",
+ "sections": [
+  {
+   "title": "Newton’s laws, mass and weight",
+   "spec": "3.1 (points 1, 2, 5 and 6)",
+   "cards": [
+    {
+     "q": [
+      "Define: Mass"
+     ],
+     "a": [
+      "Mass: the property of an object that resists change in motion (scalar, kg)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Weight"
+     ],
+     "a": [
+      "Weight: the force on a mass due to a gravitational field (vector, N).  W = mg, with g = 9.81 m s⁻²."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Momentum and force",
+   "spec": "3.1 (points 3 and 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: Linear momentum"
+     ],
+     "a": [
+      "Linear momentum: the product of mass and velocity, p = mv. It is a vector. Unit: kg m s⁻¹ or N s."
+     ]
+    },
+    {
+     "q": [
+      "Define: Force"
+     ],
+     "a": [
+      "Force: the rate of change of momentum."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Friction, drag and terminal velocity",
+   "spec": "3.2 (points 1 to 3)",
+   "cards": [
+    {
+     "q": [
+      "Define: Friction"
+     ],
+     "a": [
+      "Friction: the force that opposes relative motion (or attempted motion) between two surfaces in contact."
+     ]
+    },
+    {
+     "q": [
+      "Define: Drag (viscous force)"
+     ],
+     "a": [
+      "Drag (viscous force): the resistive force on a body moving through a fluid. Air resistance is one example."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conservation of momentum",
+   "spec": "3.3 (points 1 and 2)",
+   "cards": [
+    {
+     "q": [
+      "Define: Principle of conservation of momentum"
+     ],
+     "a": [
+      "Principle of conservation of momentum: the total momentum of a system is constant provided that no resultant external force acts on it."
+     ]
+    }
+   ]
+  }
+ ]
+}

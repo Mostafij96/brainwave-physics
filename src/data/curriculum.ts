@@ -274,6 +274,50 @@ const cambridge0625Units: Unit[] = [
   },
 ];
 
+const cambridge9702Units: Unit[] = [
+  {
+    n: 1,
+    slug: 'as-level',
+    title: 'AS Level (Topics 1–11)',
+    subtitle: 'Cambridge AS Level 9702 · Papers 1, 2 and 3',
+    chapters: [
+      { n: 1, slug: 'topic-1-physical-quantities-and-units', title: "Physical Quantities and Units", emoji: '📏', color: 'sky', spec: '1', blurb: "SI units, estimates, errors and uncertainties, scalars and vectors." },
+      { n: 2, slug: 'topic-2-kinematics', title: "Kinematics", emoji: '🚗', color: 'mint', spec: '2', blurb: "Motion graphs, equations of motion, free fall and projectiles." },
+      { n: 3, slug: 'topic-3-dynamics', title: "Dynamics", emoji: '🏋️', color: 'coral', spec: '3', blurb: "Newton's laws, momentum, collisions and terminal velocity." },
+      { n: 4, slug: 'topic-4-forces-density-and-pressure', title: "Forces, Density and Pressure", emoji: '⚖️', color: 'sun', spec: '4', blurb: "Turning effects, equilibrium, density, pressure and upthrust." },
+      { n: 5, slug: 'topic-5-work-energy-and-power', title: "Work, Energy and Power", emoji: '🔋', color: 'grape', spec: '5', blurb: "Work, energy conservation, efficiency and power." },
+      { n: 6, slug: 'topic-6-deformation-of-solids', title: "Deformation of Solids", emoji: '🪢', color: 'sky', spec: '6', blurb: "Stress, strain, the Young modulus, elastic and plastic behaviour." },
+      { n: 7, slug: 'topic-7-waves', title: "Waves", emoji: '🌊', color: 'mint', spec: '7', blurb: "Progressive waves, the Doppler effect, electromagnetic waves and polarisation." },
+      { n: 8, slug: 'topic-8-superposition', title: "Superposition", emoji: '〰️', color: 'coral', spec: '8', blurb: "Stationary waves, diffraction, interference and gratings." },
+      { n: 9, slug: 'topic-9-electricity', title: "Electricity", emoji: '⚡', color: 'sun', spec: '9', blurb: "Current, potential difference, resistance and resistivity." },
+      { n: 10, slug: 'topic-10-dc-circuits', title: "D.C. Circuits", emoji: '🔌', color: 'grape', spec: '10', blurb: "Internal resistance, Kirchhoff's laws and potential dividers." },
+      { n: 11, slug: 'topic-11-particle-physics', title: "Particle Physics", emoji: '⚛️', color: 'sky', spec: '11', blurb: "Atoms, nuclei, radioactive emissions and fundamental particles." },
+    ],
+  },
+  {
+    n: 2,
+    slug: 'a2-level',
+    title: 'A Level (Topics 12–25)',
+    subtitle: 'Cambridge A Level 9702 · Papers 4 and 5',
+    chapters: [
+      { n: 12, slug: 'topic-12-motion-in-a-circle', title: "Motion in a Circle", emoji: '🎡', color: 'mint', spec: '12', blurb: "Angular speed, centripetal acceleration and force." },
+      { n: 13, slug: 'topic-13-gravitational-fields', title: "Gravitational Fields", emoji: '🪐', color: 'coral', spec: '13', blurb: "Gravitational field, orbits and gravitational potential." },
+      { n: 14, slug: 'topic-14-temperature', title: "Temperature", emoji: '🌡️', color: 'sun', spec: '14', blurb: "Thermal equilibrium, temperature scales, heat capacity and latent heat." },
+      { n: 15, slug: 'topic-15-ideal-gases', title: "Ideal Gases", emoji: '🎈', color: 'grape', spec: '15', blurb: "The mole, the equation of state and kinetic theory." },
+      { n: 16, slug: 'topic-16-thermodynamics', title: "Thermodynamics", emoji: '🔥', color: 'sky', spec: '16', blurb: "Internal energy and the first law of thermodynamics." },
+      { n: 17, slug: 'topic-17-oscillations', title: "Oscillations", emoji: '🕰️', color: 'mint', spec: '17', blurb: "Simple harmonic motion, energy, damping and resonance." },
+      { n: 18, slug: 'topic-18-electric-fields', title: "Electric Fields", emoji: '🧲', color: 'coral', spec: '18', blurb: "Uniform fields, Coulomb's law and electric potential." },
+      { n: 19, slug: 'topic-19-capacitance', title: "Capacitance", emoji: '🔋', color: 'sun', spec: '19', blurb: "Capacitors, energy stored, combinations and discharge." },
+      { n: 20, slug: 'topic-20-magnetic-fields', title: "Magnetic Fields", emoji: '🧲', color: 'grape', spec: '20', blurb: "Forces on currents and charges, fields due to currents, induction." },
+      { n: 21, slug: 'topic-21-alternating-currents', title: "Alternating Currents", emoji: '🔁', color: 'sky', spec: '21', blurb: "r.m.s. values, rectification and smoothing." },
+      { n: 22, slug: 'topic-22-quantum-physics', title: "Quantum Physics", emoji: '💡', color: 'mint', spec: '22', blurb: "Photons, the photoelectric effect, wave-particle duality and energy levels." },
+      { n: 23, slug: 'topic-23-nuclear-physics', title: "Nuclear Physics", emoji: '☢️', color: 'coral', spec: '23', blurb: "Mass defect, binding energy, fission, fusion and decay." },
+      { n: 24, slug: 'topic-24-medical-physics', title: "Medical Physics", emoji: '🩺', color: 'sun', spec: '24', blurb: "Ultrasound, X-rays, CT and PET scanning." },
+      { n: 25, slug: 'topic-25-astronomy-and-cosmology', title: "Astronomy and Cosmology", emoji: '🔭', color: 'grape', spec: '25', blurb: "Luminosity, stellar radii, Hubble's law and the Big Bang." },
+    ],
+  },
+];
+
 export const SPECS: Spec[] = [
   // ---------- O Level ----------
   {
@@ -333,9 +377,9 @@ export const SPECS: Spec[] = [
     slug: 'cambridge-a-level-physics-9702',
     name: 'Cambridge International AS & A Level Physics',
     code: '9702',
-    status: 'soon',
-    blurb: 'Cambridge International AS and A Level Physics.',
-    units: [],
+    status: 'live',
+    blurb: 'Lesson notes for all 25 topics: AS Level (1–11) and A Level (12–25).',
+    units: cambridge9702Units,
   },
 ];
 

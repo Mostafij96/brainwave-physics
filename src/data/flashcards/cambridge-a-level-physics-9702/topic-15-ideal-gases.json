@@ -1,0 +1,41 @@
+{
+ "chapterTitle": "topic-15-ideal-gases",
+ "sections": [
+  {
+   "title": "The mole",
+   "spec": "15.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Mole"
+     ],
+     "a": [
+      "Mole: the SI base unit of amount of substance. One mole contains 6.02 × 10²³ particles."
+     ]
+    },
+    {
+     "q": [
+      "Define: Avogadro constant NA"
+     ],
+     "a": [
+      "Avogadro constant N<sub>A</sub>: the number of particles per unit amount of substance, 6.02 × 10²³ mol⁻¹."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Equation of state",
+   "spec": "15.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Ideal gas"
+     ],
+     "a": [
+      "Ideal gas: a gas that obeys pV ∝ T at all pressures, volumes and temperatures, where T is the thermodynamic temperature."
+     ]
+    }
+   ]
+  }
+ ]
+}

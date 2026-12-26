@@ -1,0 +1,33 @@
+{
+ "chapterTitle": "topic-19-capacitance",
+ "sections": [
+  {
+   "title": "Capacitance and energy stored",
+   "spec": "19.1 and 19.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Capacitance"
+     ],
+     "a": [
+      "Capacitance: charge per unit potential. For a parallel-plate capacitor it is the charge on one plate divided by the p.d. between the plates."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Discharging a capacitor",
+   "spec": "19.3",
+   "cards": [
+    {
+     "q": [
+      "Define: Time constant τ = RC"
+     ],
+     "a": [
+      "Time constant τ = RC: the time for the charge to fall to 1/e (about 37%) of its starting value."
+     ]
+    }
+   ]
+  }
+ ]
+}

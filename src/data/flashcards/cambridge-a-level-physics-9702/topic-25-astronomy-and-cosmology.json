@@ -1,0 +1,71 @@
+{
+ "chapterTitle": "topic-25-astronomy-and-cosmology",
+ "sections": [
+  {
+   "title": "Luminosity and standard candles",
+   "spec": "25.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Luminosity L"
+     ],
+     "a": [
+      "Luminosity L: the total power of radiation emitted by a star."
+     ]
+    },
+    {
+     "q": [
+      "Define: Radiant flux intensity F"
+     ],
+     "a": [
+      "Radiant flux intensity F: the power received per unit area, perpendicular to the direction of the radiation."
+     ]
+    },
+    {
+     "q": [
+      "Define: Standard candle"
+     ],
+     "a": [
+      "Standard candle: an astronomical object of known luminosity, for example some variable stars and supernovae."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stellar temperatures and radii",
+   "spec": "25.2",
+   "cards": [
+    {
+     "q": [
+      "Define: inversely proportional"
+     ],
+     "a": [
+      "The wavelength λ<sub>max</sub> at which a star emits maximum intensity is inversely proportional to its thermodynamic surface temperature T."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hubble's law and the Big Bang",
+   "spec": "25.3",
+   "cards": [
+    {
+     "q": [
+      "Define: Redshift"
+     ],
+     "a": [
+      "Redshift: the increase in observed wavelength (decrease in frequency) because the source is moving away."
+     ]
+    },
+    {
+     "q": [
+      "Define: directly proportional"
+     ],
+     "a": [
+      "The speed of recession of a galaxy is directly proportional to its distance from the observer."
+     ]
+    }
+   ]
+  }
+ ]
+}

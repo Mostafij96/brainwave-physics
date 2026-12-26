@@ -1,0 +1,63 @@
+{
+ "chapterTitle": "topic-13-gravitational-fields",
+ "sections": [
+  {
+   "title": "Gravitational field",
+   "spec": "13.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Gravitational field"
+     ],
+     "a": [
+      "Gravitational field: a region where a mass experiences a force."
+     ]
+    },
+    {
+     "q": [
+      "Define: Gravitational field strength g"
+     ],
+     "a": [
+      "Gravitational field strength g: force per unit mass (unit N kg⁻¹). It is a vector."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Newton's law of gravitation and orbits",
+   "spec": "13.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Newton's law of gravitation"
+     ],
+     "a": [
+      "Newton's law of gravitation: the force between two point masses is proportional to the product of the masses and inversely proportional to the square of their separation."
+     ]
+    },
+    {
+     "q": [
+      "Define: Geostationary satellite"
+     ],
+     "a": [
+      "Geostationary satellite: stays above the same point. Its period is 24 hours, it moves west to east, and its orbit is above the Equator."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gravitational potential",
+   "spec": "13.4",
+   "cards": [
+    {
+     "q": [
+      "Define: Gravitational potential φ at a point"
+     ],
+     "a": [
+      "Gravitational potential φ at a point: the work done per unit mass in bringing a small test mass from infinity to the point (unit J kg⁻¹)."
+     ]
+    }
+   ]
+  }
+ ]
+}

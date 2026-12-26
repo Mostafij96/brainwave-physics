@@ -1,0 +1,95 @@
+{
+ "chapterTitle": "topic-23-nuclear-physics",
+ "sections": [
+  {
+   "title": "Mass defect and binding energy",
+   "spec": "23.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Mass defect"
+     ],
+     "a": [
+      "Mass defect: the difference between the total mass of the separate nucleons and the mass of the nucleus."
+     ]
+    },
+    {
+     "q": [
+      "Define: Binding energy"
+     ],
+     "a": [
+      "Binding energy: the energy needed to separate all the nucleons of a nucleus to infinity."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fission and fusion",
+   "spec": "23.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Fission"
+     ],
+     "a": [
+      "Fission: a large nucleus splits into smaller nuclei."
+     ]
+    },
+    {
+     "q": [
+      "Define: Fusion"
+     ],
+     "a": [
+      "Fusion: small nuclei join to form a larger nucleus."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Radioactive decay",
+   "spec": "23.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Random"
+     ],
+     "a": [
+      "Random: it cannot be predicted which nucleus will decay, or when."
+     ]
+    },
+    {
+     "q": [
+      "Define: Spontaneous"
+     ],
+     "a": [
+      "Spontaneous: decay is not affected by external factors."
+     ]
+    },
+    {
+     "q": [
+      "Define: Activity A"
+     ],
+     "a": [
+      "Activity A: number of decays per unit time, in becquerel (Bq)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Decay constant λ"
+     ],
+     "a": [
+      "Decay constant λ: probability of decay per unit time."
+     ]
+    },
+    {
+     "q": [
+      "Define: Half-life"
+     ],
+     "a": [
+      "Half-life: time for the number of undecayed nuclei, or the activity, to halve."
+     ]
+    }
+   ]
+  }
+ ]
+}

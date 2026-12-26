@@ -1,0 +1,63 @@
+{
+ "chapterTitle": "topic-22-quantum-physics",
+ "sections": [
+  {
+   "title": "Photon energy and momentum",
+   "spec": "22.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Photon"
+     ],
+     "a": [
+      "Photon: a quantum (packet) of energy of electromagnetic radiation."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The photoelectric effect",
+   "spec": "22.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Photoelectric effect"
+     ],
+     "a": [
+      "Photoelectric effect: emission of electrons from a metal surface when electromagnetic radiation falls on it."
+     ]
+    },
+    {
+     "q": [
+      "Define: Work function Φ"
+     ],
+     "a": [
+      "Work function Φ: minimum energy needed to remove an electron from the surface."
+     ]
+    },
+    {
+     "q": [
+      "Define: Threshold frequency f₀"
+     ],
+     "a": [
+      "Threshold frequency f₀: lowest frequency that causes emission."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wave-particle duality",
+   "spec": "22.3",
+   "cards": [
+    {
+     "q": [
+      "Define: de Broglie wavelength"
+     ],
+     "a": [
+      "de Broglie wavelength: the wavelength associated with a moving particle."
+     ]
+    }
+   ]
+  }
+ ]
+}

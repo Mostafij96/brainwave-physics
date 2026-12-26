@@ -1,0 +1,109 @@
+{
+ "chapterTitle": "topic-4-forces-density-and-pressure",
+ "sections": [
+  {
+   "title": "Turning effects of forces",
+   "spec": "4.1 (points 1 to 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: Centre of gravity"
+     ],
+     "a": [
+      "Centre of gravity: the point at which the whole weight of an object may be considered to act."
+     ]
+    },
+    {
+     "q": [
+      "Define: Moment"
+     ],
+     "a": [
+      "Moment: force × perpendicular distance of the line of action of the force from the point. Unit: N m."
+     ]
+    },
+    {
+     "q": [
+      "Define: Couple"
+     ],
+     "a": [
+      "Couple: a pair of forces, equal in size and opposite in direction, whose lines of action do not coincide. It produces rotation only."
+     ]
+    },
+    {
+     "q": [
+      "Define: Torque of a couple"
+     ],
+     "a": [
+      "Torque of a couple: one of the forces × perpendicular distance between the forces."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Equilibrium of forces",
+   "spec": "4.2 (points 1 to 3)",
+   "cards": [
+    {
+     "q": [
+      "Define: the resultant force is zero"
+     ],
+     "a": [
+      "A body is in equilibrium when the resultant force is zero and the resultant torque (moment) is zero."
+     ]
+    },
+    {
+     "q": [
+      "Define: Principle of moments"
+     ],
+     "a": [
+      "Principle of moments: for a body in equilibrium, the sum of clockwise moments about a point equals the sum of anticlockwise moments about the same point."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Density and pressure",
+   "spec": "4.3 (points 1 to 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: Density"
+     ],
+     "a": [
+      "Density: mass per unit volume.  ρ = m/V  (kg m⁻³)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Pressure"
+     ],
+     "a": [
+      "Pressure: force per unit area, with the force at right angles to the area.  p = F/A  (Pa = N m⁻²)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Upthrust and Archimedes’ principle",
+   "spec": "4.3 (points 5 and 6)",
+   "cards": [
+    {
+     "q": [
+      "Define: Upthrust"
+     ],
+     "a": [
+      "Upthrust: the upward force on a body in a fluid, caused by the difference in fluid pressure between its lower and upper surfaces."
+     ]
+    },
+    {
+     "q": [
+      "Define: Archimedes’ principle"
+     ],
+     "a": [
+      "Archimedes’ principle: upthrust = weight of fluid displaced = ρgV, where ρ is the density of the fluid and V is the submerged volume."
+     ]
+    }
+   ]
+  }
+ ]
+}

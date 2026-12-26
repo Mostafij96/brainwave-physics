@@ -1,0 +1,49 @@
+{
+ "chapterTitle": "topic-10-dc-circuits",
+ "sections": [
+  {
+   "title": "Practical circuits, e.m.f. and internal resistance",
+   "spec": "10.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Electromotive force (e.m.f.)"
+     ],
+     "a": [
+      "Electromotive force (e.m.f.): energy transferred per unit charge in driving charge around a complete circuit."
+     ]
+    },
+    {
+     "q": [
+      "Define: p.d."
+     ],
+     "a": [
+      "p.d.: energy transferred per unit charge from electrical to other forms in a component."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kirchhoff’s laws and resistor combinations",
+   "spec": "10.2",
+   "cards": [
+    {
+     "q": [
+      "Define: First law"
+     ],
+     "a": [
+      "First law: the sum of the currents entering a junction equals the sum of the currents leaving it (conservation of charge)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Second law"
+     ],
+     "a": [
+      "Second law: around any closed loop, the sum of the e.m.f.s equals the sum of the p.d.s (conservation of energy)."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "chapterTitle": "topic-6-deformation-of-solids",
+ "sections": [
+  {
+   "title": "Stress, strain and the Young modulus",
+   "spec": "6.1 (points 1 to 5)",
+   "cards": [
+    {
+     "q": [
+      "Define: Hooke’s law"
+     ],
+     "a": [
+      "Hooke’s law: the extension is proportional to the force, provided the limit of proportionality is not passed."
+     ]
+    },
+    {
+     "q": [
+      "Define: Limit of proportionality"
+     ],
+     "a": [
+      "Limit of proportionality: the point beyond which force and extension are no longer proportional."
+     ]
+    },
+    {
+     "q": [
+      "Define: Spring constant"
+     ],
+     "a": [
+      "Spring constant: force per unit extension.  k = F/x  (N m⁻¹)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Stress"
+     ],
+     "a": [
+      "Stress: force per unit cross-sectional area.  σ = F/A  (Pa)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Strain"
+     ],
+     "a": [
+      "Strain: extension per unit original length.  ε = x/L  (no unit)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Young modulus"
+     ],
+     "a": [
+      "Young modulus: stress ÷ strain, up to the limit of proportionality.  (Pa)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Elastic and plastic behaviour",
+   "spec": "6.2 (points 1 to 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: Elastic deformation"
+     ],
+     "a": [
+      "Elastic deformation: the object returns to its original shape and size when the load is removed."
+     ]
+    },
+    {
+     "q": [
+      "Define: Plastic deformation"
+     ],
+     "a": [
+      "Plastic deformation: the object does not return to its original shape; there is a permanent extension."
+     ]
+    },
+    {
+     "q": [
+      "Define: Elastic limit"
+     ],
+     "a": [
+      "Elastic limit: the maximum force (or stress) for which the deformation is still elastic."
+     ]
+    }
+   ]
+  }
+ ]
+}

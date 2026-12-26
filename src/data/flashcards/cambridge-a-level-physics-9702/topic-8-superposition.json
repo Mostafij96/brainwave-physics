@@ -1,0 +1,71 @@
+{
+ "chapterTitle": "topic-8-superposition",
+ "sections": [
+  {
+   "title": "Superposition and stationary waves",
+   "spec": "8.1 (points 1, 3 and 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: Principle of superposition"
+     ],
+     "a": [
+      "Principle of superposition: when two or more waves meet at a point, the resultant displacement is the sum of the individual displacements."
+     ]
+    },
+    {
+     "q": [
+      "Define: Node"
+     ],
+     "a": [
+      "Node: a point of zero amplitude."
+     ]
+    },
+    {
+     "q": [
+      "Define: Antinode"
+     ],
+     "a": [
+      "Antinode: a point of maximum amplitude."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Diffraction",
+   "spec": "8.2 (points 1 and 2)",
+   "cards": [
+    {
+     "q": [
+      "Define: Diffraction"
+     ],
+     "a": [
+      "Diffraction: the spreading of a wave when it passes through a gap or past an edge."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Two-source interference",
+   "spec": "8.3 (points 1 to 3)",
+   "cards": [
+    {
+     "q": [
+      "Define: Interference"
+     ],
+     "a": [
+      "Interference: the superposition of waves from two sources, giving points of maximum and minimum amplitude."
+     ]
+    },
+    {
+     "q": [
+      "Define: Coherent"
+     ],
+     "a": [
+      "Coherent: having a constant phase difference (so the same frequency)."
+     ]
+    }
+   ]
+  }
+ ]
+}

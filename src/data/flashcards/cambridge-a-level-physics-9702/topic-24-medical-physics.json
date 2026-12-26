@@ -1,0 +1,93 @@
+{
+ "chapterTitle": "topic-24-medical-physics",
+ "sections": [
+  {
+   "title": "Producing and detecting ultrasound",
+   "spec": "24.1",
+   "cards": [
+    {
+     "q": [
+      "Define: piezo-electric crystal"
+     ],
+     "a": [
+      "A piezo-electric crystal (such as quartz) changes shape when a p.d. is applied across it, and generates an e.m.f. when its shape changes."
+     ]
+    },
+    {
+     "q": [
+      "Define: Ultrasound"
+     ],
+     "a": [
+      "Ultrasound: sound with a frequency above 20 kHz."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Impedance, reflection and attenuation",
+   "spec": "24.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Specific acoustic impedance Z"
+     ],
+     "a": [
+      "Specific acoustic impedance Z: the product of the density of a medium and the speed of sound in it."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "X-rays and CT scanning",
+   "spec": "24.2",
+   "cards": [
+    {
+     "q": [
+      "Define: minimum wavelength"
+     ],
+     "a": [
+      "The most energetic photon takes all the electron's kinetic energy, giving the minimum wavelength."
+     ]
+    },
+    {
+     "q": [
+      "Define: Computed tomography"
+     ],
+     "a": [
+      "Computed tomography: many X-ray images of one section are taken from different angles and combined into a 2-D image of the section; this is repeated along the body and the sections are combined into a 3-D image."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PET scanning",
+   "spec": "24.3",
+   "cards": [
+    {
+     "q": [
+      "Define: Tracer"
+     ],
+     "a": [
+      "Tracer: a substance containing radioactive nuclei that is introduced into the body and absorbed by the tissue being studied."
+     ]
+    },
+    {
+     "q": [
+      "Define: β⁺ emission"
+     ],
+     "a": [
+      "PET uses a tracer that decays by β⁺ emission, for example fluorine-18."
+     ]
+    },
+    {
+     "q": [
+      "Define: Annihilation"
+     ],
+     "a": [
+      "Annihilation: a particle meets its antiparticle and their mass becomes photon energy. Mass-energy and momentum are conserved."
+     ]
+    }
+   ]
+  }
+ ]
+}

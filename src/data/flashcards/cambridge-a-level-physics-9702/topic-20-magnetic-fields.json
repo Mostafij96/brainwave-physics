@@ -1,0 +1,57 @@
+{
+ "chapterTitle": "topic-20-magnetic-fields",
+ "sections": [
+  {
+   "title": "Magnetic fields and the force on a current",
+   "spec": "20.1 and 20.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Magnetic field"
+     ],
+     "a": [
+      "Magnetic field: a region where a force acts on a current-carrying conductor, a moving charge or a magnetic material."
+     ]
+    },
+    {
+     "q": [
+      "Define: Magnetic flux density B"
+     ],
+     "a": [
+      "Magnetic flux density B: the force per unit current per unit length on a wire at right angles to the field."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Electromagnetic induction",
+   "spec": "20.5",
+   "cards": [
+    {
+     "q": [
+      "Define: Magnetic flux Φ = BA"
+     ],
+     "a": [
+      "Magnetic flux Φ = BA, where the area is at right angles to the field. Unit: weber (Wb)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Faraday's law"
+     ],
+     "a": [
+      "Faraday's law: the induced e.m.f. is proportional to the rate of change of magnetic flux linkage."
+     ]
+    },
+    {
+     "q": [
+      "Define: Lenz's law"
+     ],
+     "a": [
+      "Lenz's law: the induced e.m.f. acts so as to oppose the change causing it."
+     ]
+    }
+   ]
+  }
+ ]
+}

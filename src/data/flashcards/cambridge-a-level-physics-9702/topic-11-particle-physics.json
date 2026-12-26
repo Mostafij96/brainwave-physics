@@ -1,0 +1,79 @@
+{
+ "chapterTitle": "topic-11-particle-physics",
+ "sections": [
+  {
+   "title": "Atoms and nuclei",
+   "spec": "11.1 (points 1 to 6)",
+   "cards": [
+    {
+     "q": [
+      "Define: Proton number Z"
+     ],
+     "a": [
+      "Proton number Z: number of protons.  Nucleon number A: number of protons plus neutrons."
+     ]
+    },
+    {
+     "q": [
+      "Define: Isotopes"
+     ],
+     "a": [
+      "Isotopes: atoms of the same element with the same number of protons and different numbers of neutrons."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Radioactive decay",
+   "spec": "11.1 (points 7 to 13)",
+   "cards": [
+    {
+     "q": [
+      "Define: Antiparticle"
+     ],
+     "a": [
+      "Antiparticle: has the same mass as its particle but opposite charge. The positron is the antiparticle of the electron."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fundamental particles",
+   "spec": "11.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Hadron"
+     ],
+     "a": [
+      "Hadron: a particle made of quarks."
+     ]
+    },
+    {
+     "q": [
+      "Define: Baryon"
+     ],
+     "a": [
+      "Baryon: a hadron of three quarks (or three antiquarks)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Meson"
+     ],
+     "a": [
+      "Meson: a hadron of one quark and one antiquark."
+     ]
+    },
+    {
+     "q": [
+      "Define: Lepton"
+     ],
+     "a": [
+      "Lepton: a fundamental particle not made of quarks (electron, positron, neutrinos)."
+     ]
+    }
+   ]
+  }
+ ]
+}

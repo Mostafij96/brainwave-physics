@@ -1,0 +1,49 @@
+{
+ "chapterTitle": "topic-12-motion-in-a-circle",
+ "sections": [
+  {
+   "title": "Angular measure and angular speed",
+   "spec": "12.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Radian"
+     ],
+     "a": [
+      "Radian: the angle subtended at the centre of a circle when the arc length is equal to the radius."
+     ]
+    },
+    {
+     "q": [
+      "Define: Angular displacement θ"
+     ],
+     "a": [
+      "Angular displacement θ: the angle turned through by the radius."
+     ]
+    },
+    {
+     "q": [
+      "Define: Angular speed ω"
+     ],
+     "a": [
+      "Angular speed ω: the angle swept out per unit time (unit: rad s⁻¹)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Centripetal acceleration and force",
+   "spec": "12.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Centripetal force"
+     ],
+     "a": [
+      "Centripetal force: the resultant force, perpendicular to the velocity, that makes a body move in a circle. It acts towards the centre."
+     ]
+    }
+   ]
+  }
+ ]
+}

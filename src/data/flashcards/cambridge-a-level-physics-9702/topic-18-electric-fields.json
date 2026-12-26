@@ -1,0 +1,55 @@
+{
+ "chapterTitle": "topic-18-electric-fields",
+ "sections": [
+  {
+   "title": "Electric fields and uniform fields",
+   "spec": "18.1 and 18.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Electric field"
+     ],
+     "a": [
+      "Electric field: a region where a charge experiences a force."
+     ]
+    },
+    {
+     "q": [
+      "Define: Electric field strength"
+     ],
+     "a": [
+      "Electric field strength: force per unit positive charge."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Coulomb's law and the field of a point charge",
+   "spec": "18.3 and 18.4",
+   "cards": [
+    {
+     "q": [
+      "Define: Coulomb's law"
+     ],
+     "a": [
+      "Coulomb's law: the force between two point charges is proportional to the product of the charges and inversely proportional to the square of their separation."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Electric potential",
+   "spec": "18.5",
+   "cards": [
+    {
+     "q": [
+      "Define: Electric potential at a point"
+     ],
+     "a": [
+      "Electric potential at a point: the work done per unit charge in moving a small positive charge from infinity to the point."
+     ]
+    }
+   ]
+  }
+ ]
+}

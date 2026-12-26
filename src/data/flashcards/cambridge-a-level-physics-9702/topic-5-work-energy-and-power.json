@@ -1,0 +1,49 @@
+{
+ "chapterTitle": "topic-5-work-energy-and-power",
+ "sections": [
+  {
+   "title": "Work, energy conservation and efficiency",
+   "spec": "5.1 (points 1 to 4)",
+   "cards": [
+    {
+     "q": [
+      "Define: Work done"
+     ],
+     "a": [
+      "Work done: force × displacement in the direction of the force.  W = Fs cos θ.  Unit: joule, J = N m."
+     ]
+    },
+    {
+     "q": [
+      "Define: Principle of conservation of energy"
+     ],
+     "a": [
+      "Principle of conservation of energy: energy cannot be created or destroyed, only changed from one form to another; the total energy of a closed system is constant."
+     ]
+    },
+    {
+     "q": [
+      "Define: Efficiency"
+     ],
+     "a": [
+      "Efficiency: useful energy output ÷ total energy input. It has no unit and may be given as a percentage. The same ratio works with power."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Power",
+   "spec": "5.1 (points 5 to 7)",
+   "cards": [
+    {
+     "q": [
+      "Define: Power"
+     ],
+     "a": [
+      "Power: work done per unit time.  P = W/t.  Unit: watt, W = J s⁻¹."
+     ]
+    }
+   ]
+  }
+ ]
+}

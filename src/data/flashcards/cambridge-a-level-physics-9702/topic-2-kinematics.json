@@ -1,0 +1,65 @@
+{
+ "chapterTitle": "topic-2-kinematics",
+ "sections": [
+  {
+   "title": "Motion quantities and graphs",
+   "spec": "2.1 (points 1 to 5)",
+   "cards": [
+    {
+     "q": [
+      "Define: Distance"
+     ],
+     "a": [
+      "Distance: total length of the path travelled (scalar)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Displacement"
+     ],
+     "a": [
+      "Displacement: distance in a straight line from a point, in a given direction (vector)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Speed"
+     ],
+     "a": [
+      "Speed: distance travelled per unit time (scalar)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Velocity"
+     ],
+     "a": [
+      "Velocity: rate of change of displacement (vector)."
+     ]
+    },
+    {
+     "q": [
+      "Define: Acceleration"
+     ],
+     "a": [
+      "Acceleration: rate of change of velocity (vector)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Measuring the acceleration of free fall",
+   "spec": "2.1 (point 8)",
+   "cards": [
+    {
+     "q": [
+      "Define: Why a graph?"
+     ],
+     "a": [
+      "Why a graph? It averages random errors, shows any odd reading, and a systematic error appears as an intercept without changing the gradient much."
+     ]
+    }
+   ]
+  }
+ ]
+}

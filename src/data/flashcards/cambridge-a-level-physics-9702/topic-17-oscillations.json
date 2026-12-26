@@ -1,0 +1,49 @@
+{
+ "chapterTitle": "topic-17-oscillations",
+ "sections": [
+  {
+   "title": "Simple harmonic motion",
+   "spec": "17.1",
+   "cards": [
+    {
+     "q": [
+      "Define: Simple harmonic motion"
+     ],
+     "a": [
+      "Simple harmonic motion: motion in which the acceleration is proportional to the displacement from a fixed point and is always directed towards that point."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Damped and forced oscillations, resonance",
+   "spec": "17.3",
+   "cards": [
+    {
+     "q": [
+      "Define: Damping"
+     ],
+     "a": [
+      "Damping: loss of energy from an oscillating system because of resistive forces."
+     ]
+    },
+    {
+     "q": [
+      "Define: Natural frequency"
+     ],
+     "a": [
+      "Natural frequency: the frequency of free oscillation."
+     ]
+    },
+    {
+     "q": [
+      "Define: Resonance"
+     ],
+     "a": [
+      "Resonance: maximum amplitude of oscillation, when the driving frequency equals the natural frequency."
+     ]
+    }
+   ]
+  }
+ ]
+}

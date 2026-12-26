@@ -1,0 +1,33 @@
+{
+ "chapterTitle": "topic-21-alternating-currents",
+ "sections": [
+  {
+   "title": "Alternating current and r.m.s. values",
+   "spec": "21.1",
+   "cards": [
+    {
+     "q": [
+      "Define: r.m.s. value of an alternating current"
+     ],
+     "a": [
+      "r.m.s. value of an alternating current: the steady direct current that delivers the same mean power to a resistor."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rectification",
+   "spec": "21.2",
+   "cards": [
+    {
+     "q": [
+      "Define: Rectification"
+     ],
+     "a": [
+      "Rectification: conversion of an alternating current or voltage into a direct one."
+     ]
+    }
+   ]
+  }
+ ]
+}
