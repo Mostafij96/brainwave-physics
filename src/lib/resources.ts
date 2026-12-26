@@ -43,6 +43,10 @@ export interface McqCard {
   src: string;
   imgs: { f: string; w: number; h: number }[];
   a: 'A' | 'B' | 'C' | 'D';
+  // typed questions (Edexcel): text before the diagram, the question itself, and the four options
+  pre?: string[];
+  post?: string;
+  opts?: string[];
 }
 export interface McqDeck {
   sections: { title: string; cards: McqCard[] }[];
