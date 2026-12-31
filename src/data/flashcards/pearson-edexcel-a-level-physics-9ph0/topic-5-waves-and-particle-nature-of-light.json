@@ -1,0 +1,47 @@
+{
+ "chapterTitle": "topic-5-waves-and-particle-nature-of-light",
+ "sections": [
+  {
+   "title": "Total internal reflection",
+   "spec": "72 and 73",
+   "cards": [
+    {
+     "q": [
+      "Define: Total internal reflection"
+     ],
+     "a": [
+      "Total internal reflection needs light travelling from a higher to a lower refractive index, at an angle of incidence greater than the critical angle."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Polarisation and diffraction",
+   "spec": "82 and 83",
+   "cards": [
+    {
+     "q": [
+      "Define: plane-polarised"
+     ],
+     "a": [
+      "A plane-polarised wave oscillates in only one plane that contains the direction of travel."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Photons and the photoelectric effect",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: photon"
+     ],
+     "a": [
+      "A photon is a discrete packet (quantum) of electromagnetic energy."
+     ]
+    }
+   ]
+  }
+ ]
+}

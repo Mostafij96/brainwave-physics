@@ -1,0 +1,85 @@
+{
+ "chapterTitle": "topic-2-mechanics",
+ "sections": [
+  {
+   "title": "Free-body diagrams and Newton’s laws",
+   "spec": "16, 17, 18 and 20",
+   "cards": [
+    {
+     "q": [
+      "Define: First law"
+     ],
+     "a": [
+      "First law: an object stays at rest or moves with constant velocity unless a resultant force acts on it."
+     ]
+    },
+    {
+     "q": [
+      "Define: Second law"
+     ],
+     "a": [
+      "Second law: ΣF = ma (mass constant). The acceleration is in the direction of the resultant force."
+     ]
+    },
+    {
+     "q": [
+      "Define: Third law"
+     ],
+     "a": [
+      "Third law: if A exerts a force on B, then B exerts an equal and opposite force of the same type on A."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Momentum and its conservation",
+   "spec": "21 and 22",
+   "cards": [
+    {
+     "q": [
+      "Define: Principle of conservation of momentum"
+     ],
+     "a": [
+      "Principle of conservation of momentum: the total momentum of a system stays constant, provided no external resultant force acts on it."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Moments and centre of gravity",
+   "spec": "23 and 24",
+   "cards": [
+    {
+     "q": [
+      "Define: Moment of a force about a point"
+     ],
+     "a": [
+      "Moment of a force about a point = force × perpendicular distance from the point to the line of action of the force. Unit: N m."
+     ]
+    },
+    {
+     "q": [
+      "Define: Principle of moments"
+     ],
+     "a": [
+      "Principle of moments: for a body in equilibrium, the sum of clockwise moments about any point equals the sum of anticlockwise moments about that point."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Work, kinetic and potential energy",
+   "spec": "25, 26, 27 and 28",
+   "cards": [
+    {
+     "q": [
+      "Define: Principle of conservation of energy"
+     ],
+     "a": [
+      "Principle of conservation of energy: energy cannot be created or destroyed, only transferred from one store to another. The total is constant."
+     ]
+    }
+   ]
+  }
+ ]
+}

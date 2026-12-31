@@ -61,7 +61,7 @@ const payload = JSON.stringify({
     <!-- Controls -->
     <div class="mt-6 flex flex-wrap items-center gap-3">
       <label class="sr-only" for="fc-section">Section</label>
-      <select id="fc-section" class="rounded-full border-2 border-[#d6e0f5] bg-white px-4 py-2 text-sm font-bold">
+      <select id="fc-section" class="min-w-0 max-w-full rounded-full border-2 border-[#d6e0f5] bg-white px-4 py-2 text-sm font-bold">
         <option value="all">All sections</option>
         {deck.sections.map((s, i) => <option value={String(i)}>{s.title}</option>)}
       </select>

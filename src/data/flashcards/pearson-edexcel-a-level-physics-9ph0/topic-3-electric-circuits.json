@@ -1,0 +1,41 @@
+{
+ "chapterTitle": "topic-3-electric-circuits",
+ "sections": [
+  {
+   "title": "Current, potential difference and resistance",
+   "spec": "31, 32 and 33",
+   "cards": [
+    {
+     "q": [
+      "Define: Ohm’s law"
+     ],
+     "a": [
+      "Ohm’s law: the current in a conductor is directly proportional to the potential difference across it, provided the temperature (and other physical conditions) stay constant."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "e.m.f., internal resistance and core practical 3",
+   "spec": "45 and 46",
+   "cards": [
+    {
+     "q": [
+      "Define: e.m.f. ε"
+     ],
+     "a": [
+      "e.m.f. ε: the energy transferred from other forms to electrical energy per unit charge by the source."
+     ]
+    },
+    {
+     "q": [
+      "Define: Terminal p.d. V"
+     ],
+     "a": [
+      "Terminal p.d. V: the energy per unit charge delivered to the external circuit."
+     ]
+    }
+   ]
+  }
+ ]
+}

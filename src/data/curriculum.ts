@@ -318,6 +318,23 @@ const cambridge9702Units: Unit[] = [
   },
 ];
 
+const edexcel9PH0Units: Unit[] = [
+  {
+    n: 1,
+    slug: 'all-topics',
+    title: 'Topics 1–6',
+    subtitle: 'Pearson Edexcel A Level 9PH0 · Topics 7–13 are coming soon',
+    chapters: [
+      { n: 1, slug: 'topic-1-working-as-a-physicist', title: 'Working as a Physicist', emoji: '📏', color: 'sky', spec: '1', blurb: 'Quantities, units, estimates, uncertainty and science in society.' },
+      { n: 2, slug: 'topic-2-mechanics', title: 'Mechanics', emoji: '🚗', color: 'mint', spec: '2', blurb: 'Motion, forces, momentum, moments, work, energy and power.' },
+      { n: 3, slug: 'topic-3-electric-circuits', title: 'Electric Circuits', emoji: '⚡', color: 'sun', spec: '3', blurb: 'Current, resistance, resistivity, potential dividers and e.m.f.' },
+      { n: 4, slug: 'topic-4-materials', title: 'Materials', emoji: '🪢', color: 'coral', spec: '4', blurb: 'Fluids, viscosity, Hooke’s law and the Young modulus.' },
+      { n: 5, slug: 'topic-5-waves-and-particle-nature-of-light', title: 'Waves and Particle Nature of Light', emoji: '🌊', color: 'grape', spec: '5', blurb: 'Waves, optics, diffraction, photons and energy levels.' },
+      { n: 6, slug: 'topic-6-further-mechanics', title: 'Further Mechanics', emoji: '🎡', color: 'sky', spec: '6', blurb: 'Impulse, collisions and circular motion.' },
+    ],
+  },
+];
+
 export const SPECS: Spec[] = [
   // ---------- O Level ----------
   {
@@ -361,6 +378,16 @@ export const SPECS: Spec[] = [
     units: cambridge5054Units,
   },
   // ---------- A Level ----------
+  {
+    level: 'a-level',
+    board: 'Edexcel',
+    slug: 'pearson-edexcel-a-level-physics-9ph0',
+    name: 'Pearson Edexcel A Level Physics',
+    code: '9PH0',
+    status: 'live',
+    blurb: 'Lesson notes for Topics 1–6. Topics 7–13 are coming soon.',
+    units: edexcel9PH0Units,
+  },
   {
     level: 'a-level',
     board: 'Edexcel',

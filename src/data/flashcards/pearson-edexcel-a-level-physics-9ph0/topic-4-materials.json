@@ -1,0 +1,33 @@
+{
+ "chapterTitle": "topic-4-materials",
+ "sections": [
+  {
+   "title": "Density and upthrust",
+   "spec": "49 and 50",
+   "cards": [
+    {
+     "q": [
+      "Define: Upthrust"
+     ],
+     "a": [
+      "Upthrust on a body in a fluid equals the weight of the fluid displaced."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Viscosity, Stokes’ law and core practical 4",
+   "spec": "51 and 52",
+   "cards": [
+    {
+     "q": [
+      "Define: Conditions"
+     ],
+     "a": [
+      "Conditions: a small sphere, moving slowly, with laminar flow, in a fluid of large extent."
+     ]
+    }
+   ]
+  }
+ ]
+}

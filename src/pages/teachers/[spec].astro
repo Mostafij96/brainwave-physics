@@ -29,7 +29,7 @@ const paid = [
   { icon: '✅', title: 'Worksheets and marking schemes', text: 'Worksheets with marking schemes and worked solutions.' },
 ]
   // only list slides and mock tests where they exist today
-  .filter((p) => spec.board === 'Edexcel' || p.icon === '📚' || p.icon === '❓');
+  .filter((p) => (spec.board === 'Edexcel' && spec.code !== '9PH0') || p.icon === '📚' || p.icon === '❓');
 ---
 
 <Base

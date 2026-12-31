@@ -1,0 +1,49 @@
+{
+ "chapterTitle": "topic-1-working-as-a-physicist",
+ "sections": [
+  {
+   "title": "Quantities, units and estimates",
+   "spec": "1 and 3",
+   "cards": [
+    {
+     "q": [
+      "Define: Base quantity"
+     ],
+     "a": [
+      "Base quantity: a quantity that is not defined in terms of other quantities."
+     ]
+    },
+    {
+     "q": [
+      "Define: Derived quantity"
+     ],
+     "a": [
+      "Derived quantity: a quantity formed from base quantities by multiplication or division."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Science in society",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: Peer review"
+     ],
+     "a": [
+      "Peer review: other experts in the field check the method, data and conclusions before a paper is published."
+     ]
+    },
+    {
+     "q": [
+      "Define: Validation"
+     ],
+     "a": [
+      "Validation: an idea gains support when independent groups reproduce the results and its predictions are correct."
+     ]
+    }
+   ]
+  }
+ ]
+}
