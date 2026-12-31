@@ -44,10 +44,10 @@ const resHref = url(`resources/${spec.level}/${spec.slug}/${unit.slug}/${chapter
 
     <div class={`mt-4 rounded-[2rem] p-8 ${col.soft}`}>
       <div class="flex items-center gap-4">
-        <div class="grid h-16 w-16 place-items-center rounded-2xl bg-white text-4xl">{chapter.emoji}</div>
-        <div>
+        <div class="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-white text-4xl">{chapter.emoji}</div>
+        <div class="min-w-0">
           <p class="text-sm font-extrabold text-ink/60">{unit.title} · Chapter {chapter.n} · {specLabel(chapter.spec)}</p>
-          <h1 class="text-3xl font-extrabold leading-tight md:text-4xl">{chapter.title}</h1>
+          <h1 class="break-words text-2xl font-extrabold leading-tight sm:text-3xl md:text-4xl">{chapter.title}</h1>
         </div>
       </div>
       <p class="mt-4 text-ink/75">{chapter.blurb}</p>

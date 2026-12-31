@@ -1,0 +1,27 @@
+{
+ "chapterTitle": "topic-10-space",
+ "sections": [
+  {
+   "title": "Luminosity and distances",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: Luminosity"
+     ],
+     "a": [
+      "Luminosity L is the total power radiated by a star (W). Intensity I is the power received per unit area (W m⁻²)."
+     ]
+    },
+    {
+     "q": [
+      "Define: standard candle"
+     ],
+     "a": [
+      "A standard candle is an object of known luminosity, such as a Cepheid variable or a type Ia supernova."
+     ]
+    }
+   ]
+  }
+ ]
+}

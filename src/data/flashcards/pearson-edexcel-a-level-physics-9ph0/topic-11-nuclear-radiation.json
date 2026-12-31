@@ -1,0 +1,41 @@
+{
+ "chapterTitle": "topic-11-nuclear-radiation",
+ "sections": [
+  {
+   "title": "Binding energy, fission and fusion",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: Mass deficit"
+     ],
+     "a": [
+      "Mass deficit Δm is the mass of the separate nucleons minus the mass of the nucleus. Binding energy is the energy needed to separate a nucleus into its nucleons."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Radioactive decay and half-life",
+   "spec": "172 and 173",
+   "cards": [
+    {
+     "q": [
+      "Define: Random"
+     ],
+     "a": [
+      "Random: we cannot predict which nucleus will decay next, or when. Spontaneous: decay is not affected by outside conditions."
+     ]
+    },
+    {
+     "q": [
+      "Define: Half-life"
+     ],
+     "a": [
+      "Half-life t½ is the average time for the number of undecayed nuclei (or the activity) to halve."
+     ]
+    }
+   ]
+  }
+ ]
+}

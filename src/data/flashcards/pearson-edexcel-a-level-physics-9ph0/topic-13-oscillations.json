@@ -1,0 +1,33 @@
+{
+ "chapterTitle": "topic-13-oscillations",
+ "sections": [
+  {
+   "title": "Simple harmonic motion",
+   "spec": "181 and 182",
+   "cards": [
+    {
+     "q": [
+      "Define: Simple harmonic motion"
+     ],
+     "a": [
+      "Simple harmonic motion: the resultant force (and acceleration) is proportional to the displacement from equilibrium and always directed towards it."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Resonance and core practical 16",
+   "spec": "186 and 187",
+   "cards": [
+    {
+     "q": [
+      "Define: Resonance"
+     ],
+     "a": [
+      "Resonance: when the driving frequency equals the natural frequency, energy transfer is greatest and the amplitude is a maximum."
+     ]
+    }
+   ]
+  }
+ ]
+}

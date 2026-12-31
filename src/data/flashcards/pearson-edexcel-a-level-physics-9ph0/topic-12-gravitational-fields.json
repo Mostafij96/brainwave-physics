@@ -1,0 +1,33 @@
+{
+ "chapterTitle": "topic-12-gravitational-fields",
+ "sections": [
+  {
+   "title": "Gravitational field and Newton’s law",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: gravitational field"
+     ],
+     "a": [
+      "A gravitational field is a region where a mass experiences a force. Field strength g is the force per unit mass: g = F/m (N kg⁻¹)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gravitational potential and comparison of fields",
+   "spec": "178 and 179",
+   "cards": [
+    {
+     "q": [
+      "Define: Gravitational potential"
+     ],
+     "a": [
+      "Gravitational potential V is the work done per unit mass to bring a small mass from infinity to the point (J kg⁻¹). V = 0 at infinity."
+     ]
+    }
+   ]
+  }
+ ]
+}

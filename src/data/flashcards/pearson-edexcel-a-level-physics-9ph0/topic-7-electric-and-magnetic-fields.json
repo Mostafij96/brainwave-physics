@@ -1,0 +1,75 @@
+{
+ "chapterTitle": "topic-7-electric-and-magnetic-fields",
+ "sections": [
+  {
+   "title": "Electric fields and Coulomb’s law",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: electric field"
+     ],
+     "a": [
+      "An electric field is a region where a charge experiences a force. Field strength E is the force per unit positive charge."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Electric potential and uniform fields",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: Electric potential"
+     ],
+     "a": [
+      "Electric potential at a point is the work done per unit positive charge in bringing it from infinity."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Capacitance and stored energy",
+   "spec": "116 and 117",
+   "cards": [
+    {
+     "q": [
+      "Define: Capacitance"
+     ],
+     "a": [
+      "Capacitance is the charge stored per unit potential difference."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Core practical 11 Charge and discharge",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: Time constant"
+     ],
+     "a": [
+      "Time constant τ = RC: the time for the charge (or p.d., or current) to fall to 37% of its first value."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Electromagnetic induction",
+   "spec": "",
+   "cards": [
+    {
+     "q": [
+      "Define: Faraday"
+     ],
+     "a": [
+      "Faraday: the induced e.m.f. equals the rate of change of flux linkage. Lenz: its direction opposes the change that causes it."
+     ]
+    }
+   ]
+  }
+ ]
+}
